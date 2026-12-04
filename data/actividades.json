@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-03T08:37:39.809249+00:00",
-  "total": 259,
+  "generado": "2026-12-04T07:17:08.936807+00:00",
+  "total": 265,
   "actividades": [
     {
       "Código": "271104FEDAP012",
@@ -97,6 +97,18 @@
       "Dirigido a": "Enseñanzas de regimen especial",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271104KRE633/"
+    },
+    {
+      "Código": "271105FED003",
+      "Título": "GESTIÓN DE CONFLICTOS Y ACCIÓN TUTORIAL: DEL CONFLICTO AL ENCUENTRO",
+      "CEP": "11200023 - CEP Jerez de la Frontera",
+      "Modalidad": "Curso",
+      "Estado": "Abierto plazo solicitudes",
+      "Inicio": "12/01/2027",
+      "Fin": "09/02/2027",
+      "Dirigido a": "Internivelar",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271105FED003/"
     },
     {
       "Código": "271105FP108",
@@ -255,6 +267,18 @@
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271811GE094/"
     },
     {
+      "Código": "271811GE100",
+      "Título": "CUADERNO DE SÉNECA Y PLATAFORMA IPASEN PARA EDUCACIÓN INFANTIL Y EDUCACIÓN PRIMARIA",
+      "CEP": "18200016 - CEP Granada",
+      "Modalidad": "Curso Semipresencial",
+      "Estado": "Abierto plazo solicitudes",
+      "Inicio": "20/01/2027",
+      "Fin": "10/02/2027",
+      "Dirigido a": "Internivelar",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271811GE100/"
+    },
+    {
       "Código": "271811GE136",
       "Título": "LIDERAZGO EN ACCIÓN:RED CO-CREATIVA DE EQUIPOS DIRECTIVOS PARA LA TRANSFORMACIÓN EDUCATIVA",
       "CEP": "18200016 - CEP Granada",
@@ -387,6 +411,18 @@
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272115KPF582/"
     },
     {
+      "Código": "272116GE101",
+      "Título": "LA ATENCIÓN A LOS PROBLEMAS DE CONDUCTA EN EDUCACIÓN SECUNDARIA. UN ABORDAJE RESPETUOSO, CONTUNDENTE Y EFICAZ",
+      "CEP": "21200025 - CEP Bollullos - Valverde",
+      "Modalidad": "Curso",
+      "Estado": "Abierto plazo solicitudes",
+      "Inicio": "09/02/2027",
+      "Fin": "02/03/2027",
+      "Dirigido a": "Educación secundaria obligatoria",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272116GE101/"
+    },
+    {
       "Código": "272318FP001",
       "Título": "PAQUETE SOFTWARE DEL SOL (FACTUSOL, NOMINASOL Y CONTASOL)",
       "CEP": "23200016 - CEP Jaén",
@@ -397,6 +433,30 @@
       "Dirigido a": "Form. profesional y art. plast. y diseño",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272318FP001/"
+    },
+    {
+      "Código": "272318FP004",
+      "Título": "USO Y MANEJO DE INSTRUMENTACIÓN DE TURBIDÍMETRO/FOTÓMETRO DE CLORO LIBRE, DE AQUAPHON A-50 SDR Y DE CENTRAL CONTRA INCENDIO",
+      "CEP": "23200016 - CEP Jaén",
+      "Modalidad": "Curso",
+      "Estado": "Abierto plazo solicitudes",
+      "Inicio": "13/01/2027",
+      "Fin": "27/01/2027",
+      "Dirigido a": "Form. profesional y art. plast. y diseño",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272318FP004/"
+    },
+    {
+      "Código": "272318FP007",
+      "Título": "SOFTWARE RESOLUME",
+      "CEP": "23200016 - CEP Jaén",
+      "Modalidad": "Curso",
+      "Estado": "Abierto plazo solicitudes",
+      "Inicio": "19/01/2027",
+      "Fin": "18/02/2027",
+      "Dirigido a": "Form. profesional y art. plast. y diseño",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272318FP007/"
     },
     {
       "Código": "272318FP011",
@@ -1227,6 +1287,18 @@
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274131GE011/"
     },
     {
+      "Código": "274131GE012",
+      "Título": "RUTA PRÁCTICA PARA LA GESTIÓN DE LA DIVERSIDAD EN SÉNECA",
+      "CEP": "41200054 - CEP Lebrija",
+      "Modalidad": "Jornadas",
+      "Estado": "Abierto plazo solicitudes",
+      "Inicio": "21/01/2027",
+      "Fin": "21/01/2027",
+      "Dirigido a": "Internivelar",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274131GE012/"
+    },
+    {
       "Código": "274132PR012",
       "Título": "FORMACIÓN PARA COORDINADORES Y COORDINADORAS DEL PLAN DE SALUD LABORAL Y PREVENCIÓN DE RIESGOS LABORALES",
       "CEP": "41200066 - CEP Lora del Río",
@@ -1357,6 +1429,18 @@
       "Dirigido a": "Internivelar",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279903KPI546/"
+    },
+    {
+      "Código": "279904KPF574",
+      "Título": "574. MEJORA DE LA COMPETENCIA LECTORA EN EL AULA DE EDUCACIÓN INFANTIL Y PRIMARIA - NIVEL I",
+      "CEP": "11200011 - CEP Cádiz",
+      "Modalidad": "Curso a Distancia",
+      "Estado": "Abierto plazo solicitudes",
+      "Inicio": "11/01/2027",
+      "Fin": "26/02/2027",
+      "Dirigido a": "Internivelar",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279904KPF574/"
     },
     {
       "Código": "279905KFP496",
@@ -1587,6 +1671,18 @@
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279920CAV285/"
     },
     {
+      "Código": "279920KPF569",
+      "Título": "569. MEJORA DE LA COMPETENCIA MATEMÁTICA EN EL AULA DE EDUCACIÓN INFANTIL Y PRIMARIA - NIVEL I",
+      "CEP": "23200031 - CEP Úbeda",
+      "Modalidad": "Curso a Distancia",
+      "Estado": "Abierto plazo solicitudes",
+      "Inicio": "11/01/2027",
+      "Fin": "26/02/2027",
+      "Dirigido a": "Internivelar",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279920KPF569/"
+    },
+    {
       "Código": "279920KPF571",
       "Título": "571. MEJORA DE LA COMPETENCIA MATEMÁTICA EN EL AULA DE EDUCACIÓN SECUNDARIA Y CFGB - NIVEL I",
       "CEP": "23200031 - CEP Úbeda",
@@ -1717,6 +1813,18 @@
       "Dirigido a": "Equipos directivos",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279927KPF543/"
+    },
+    {
+      "Código": "279927KPF576",
+      "Título": "576. COMPETENCIA LECTORA NIVEL INICIACIÓN SECUNDARIA Y CFGB",
+      "CEP": "41200017 - CEP Sevilla",
+      "Modalidad": "Curso a Distancia",
+      "Estado": "Abierto plazo solicitudes",
+      "Inicio": "11/01/2027",
+      "Fin": "26/02/2027",
+      "Dirigido a": "Internivelar",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279927KPF576/"
     },
     {
       "Código": "279930KFP496",
@@ -2223,18 +2331,6 @@
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271409PR002/"
     },
     {
-      "Código": "271410FP002",
-      "Título": "ACTUALIZACIÓN NORMATIVA EN MATERIA LABORAL",
-      "CEP": "14200034 - CEP Priego - Montilla",
-      "Modalidad": "Curso",
-      "Estado": "Publicadas Listas Definitivas",
-      "Inicio": "24/11/2026",
-      "Fin": "03/12/2026",
-      "Dirigido a": "Form. profesional y art. plast. y diseño",
-      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271410FP002/"
-    },
-    {
       "Código": "271410GE022",
       "Título": "DESARROLLO DE ACTUACIONES FORMATIVAS EN EL AULA DEL FUTURO + RECURSOS ESCUELA 4.0",
       "CEP": "14200034 - CEP Priego - Montilla",
@@ -2593,18 +2689,6 @@
       "Dirigido a": "Educación secundaria obligatoria",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127ACT036/"
-    },
-    {
-      "Código": "274127AFP011",
-      "Título": "FERMENTACIONES, ALIMENTOS VIVOS Y PROCESOS DE MADURACIÓN EN LA COCINA CONTEMPORÁNEA",
-      "CEP": "41200017 - CEP Sevilla",
-      "Modalidad": "Curso",
-      "Estado": "Publicadas Listas Definitivas",
-      "Inicio": "09/12/2026",
-      "Fin": "10/12/2026",
-      "Dirigido a": "Form. profesional y art. plast. y diseño",
-      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127AFP011/"
     },
     {
       "Código": "274127PCT031",
@@ -3097,18 +3181,6 @@
       "Dirigido a": "Equipos directivos",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279930QPF248/"
-    },
-    {
-      "Código": "279933FP007",
-      "Título": "RE-CARGA FP. I CONGRESO ANDALUZ DE BIENESTAR DOCENTE EN FORMACIÓN PROFESIONAL",
-      "CEP": "29020723 - CEP para la Innovación en Formación Profesional",
-      "Modalidad": "Curso Semipresencial",
-      "Estado": "Publicadas Listas Definitivas",
-      "Inicio": "02/12/2026",
-      "Fin": "08/01/2027",
-      "Dirigido a": "Form. profesional y art. plast. y diseño",
-      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279933FP007/"
     }
   ]
 }
