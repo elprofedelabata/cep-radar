@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-05T04:01:57.104662+00:00",
+  "generado": "2026-12-05T16:03:37.058725+00:00",
   "total": 275,
   "actividades": [
     {
@@ -841,18 +841,6 @@
       "Dirigido a": "Educación primaria",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272923GE402/"
-    },
-    {
-      "Código": "272923GE603",
-      "Título": "GESTIÓN DEL AULA DE IDIOMAS: HERRAMIENTAS DIGITALES Y DE GESTIÓN EMOCIONAL",
-      "CEP": "29200026 - CEP Marbella - Coín",
-      "Modalidad": "Curso",
-      "Estado": "Abierto plazo solicitudes",
-      "Inicio": "10/12/2026",
-      "Fin": "18/03/2027",
-      "Dirigido a": "Enseñanzas de regimen especial",
-      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272923GE603/"
     },
     {
       "Código": "272923GE852",
@@ -2257,6 +2245,18 @@
       "Dirigido a": "Internivelar",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272318GE014/"
+    },
+    {
+      "Código": "272923GE603",
+      "Título": "GESTIÓN DEL AULA DE IDIOMAS: HERRAMIENTAS DIGITALES Y DE GESTIÓN EMOCIONAL",
+      "CEP": "29200026 - CEP Marbella - Coín",
+      "Modalidad": "Curso",
+      "Estado": "Publicadas Listas Provisionales",
+      "Inicio": "10/12/2026",
+      "Fin": "18/03/2027",
+      "Dirigido a": "Enseñanzas de regimen especial",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272923GE603/"
     },
     {
       "Código": "272925GE505",
