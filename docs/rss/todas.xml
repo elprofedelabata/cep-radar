@@ -5,7 +5,7 @@
     <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/</link>
     <description>Todas las actividades formativas de los CEP de Andalucía</description>
     <language>es</language>
-    <lastBuildDate>Tue, 08 Dec 2026 07:59:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 22:11:16 +0000</lastBuildDate>
     <item>
       <title>271104FEDAP061 — CREAR, EXPERIMENTAR Y EXPRESAR: LA CREATIVIDAD MUSICAL EN EL AULA DE MÚSICA</title>
       <description>11200011 - CEP Cádiz | Curso | 23/01/2027 → 23/01/2027 | Dirigido a: Internivelar | Estado: Abierto plazo solicitudes</description>
@@ -96,13 +96,6 @@
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271408GE039/</link>
       <guid isPermaLink="false">271408GE039</guid>
       <pubDate>Fri, 20 Nov 2026 18:57:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>271408GE107 — ESP32 INICIACIÓN A LA PROGRAMACIÓN Y LOS SISTEMAS INTERACTIVOS (INICIACIÓN) II</title>
-      <description>14200010 - CEP Córdoba | Curso con Seguimiento | 09/12/2026 → 21/12/2026 | Dirigido a: Educación secundaria obligatoria | Estado: Abierto plazo solicitudes</description>
-      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271408GE107/</link>
-      <guid isPermaLink="false">271408GE107</guid>
-      <pubDate>Fri, 27 Nov 2026 11:42:35 +0000</pubDate>
     </item>
     <item>
       <title>271408PR033 — JORNADAS PROVINCIALES DE EEOOII. NUEVAS MIRADAS PARA LA ENSEÑANZA DE IDIOMAS (PRESENCIAL)</title>
@@ -602,20 +595,6 @@
       <pubDate>Thu, 12 Nov 2026 18:40:27 +0000</pubDate>
     </item>
     <item>
-      <title>274127AAD006 — ASESORAMIENTO EN IES SAN JERÓNIMO: ILUMINACIÓN Y SONIDO</title>
-      <description>41200017 - CEP Sevilla | Otros | 15/12/2026 → 15/12/2026 | Dirigido a: Educación secundaria obligatoria | Estado: Abierto plazo solicitudes</description>
-      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127AAD006/</link>
-      <guid isPermaLink="false">274127AAD006</guid>
-      <pubDate>Wed, 25 Nov 2026 23:27:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>274127AAD008 — ACTIVIDADES FÍSICAS CON ACOMPAÑAMIENTO MUSICAL</title>
-      <description>41200017 - CEP Sevilla | Curso | 19/01/2027 → 09/02/2027 | Dirigido a: Educación secundaria obligatoria | Estado: Abierto plazo solicitudes</description>
-      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127AAD008/</link>
-      <guid isPermaLink="false">274127AAD008</guid>
-      <pubDate>Wed, 18 Nov 2026 22:27:35 +0000</pubDate>
-    </item>
-    <item>
       <title>274127AAD012 — MUSICOTERAPIA EN EL AULA</title>
       <description>41200017 - CEP Sevilla | Curso | 11/01/2027 → 27/01/2027 | Dirigido a: Educación secundaria obligatoria | Estado: Abierto plazo solicitudes</description>
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127AAD012/</link>
@@ -754,6 +733,13 @@
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279901KPF432/</link>
       <guid isPermaLink="false">279901KPF432</guid>
       <pubDate>Wed, 02 Dec 2026 03:54:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>279901KPI441 — JORNADA DE FORMACIÓN CAMBRIDGE: CLIL METHODOLOGY AND PRACTICE</title>
+      <description>04200019 - CEP Almería | Curso a Distancia | 14/01/2027 → 14/03/2027 | Dirigido a: Internivelar | Estado: Abierto plazo solicitudes</description>
+      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279901KPI441/</link>
+      <guid isPermaLink="false">279901KPI441</guid>
+      <pubDate>Tue, 08 Dec 2026 22:11:16 +0000</pubDate>
     </item>
     <item>
       <title>279902CI437 — LA COORDINACIÓN DEL BIENESTAR Y PROTECCIÓN DEL ALUMNADO EN CENTROS DOCENTES DE ANDALUCÍA</title>
@@ -1274,6 +1260,20 @@
       <pubDate>Tue, 03 Nov 2026 14:49:13 +0000</pubDate>
     </item>
     <item>
+      <title>274127AAD006 — ASESORAMIENTO EN IES SAN JERÓNIMO: ILUMINACIÓN Y SONIDO</title>
+      <description>41200017 - CEP Sevilla | Otros | 15/12/2026 → 15/12/2026 | Dirigido a: Educación secundaria obligatoria | Estado: Finalizado plazo solicitudes</description>
+      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127AAD006/</link>
+      <guid isPermaLink="false">274127AAD006</guid>
+      <pubDate>Wed, 25 Nov 2026 23:27:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>274127AAD008 — ACTIVIDADES FÍSICAS CON ACOMPAÑAMIENTO MUSICAL</title>
+      <description>41200017 - CEP Sevilla | Curso | 19/01/2027 → 09/02/2027 | Dirigido a: Educación secundaria obligatoria | Estado: Finalizado plazo solicitudes</description>
+      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127AAD008/</link>
+      <guid isPermaLink="false">274127AAD008</guid>
+      <pubDate>Wed, 18 Nov 2026 22:27:35 +0000</pubDate>
+    </item>
+    <item>
       <title>279917PF001 — FORMACIÓN DEL PERSONAL FUNCIONARIO EN PRÁCTICAS 2026-27. FASE PRESENCIAL (TODAS LAS RESOLUCIONES).  SESIONES DE TARDE</title>
       <description>21200037 - CEP Aracena | Curso | 19/10/2026 → 21/01/2027 | Dirigido a: Internivelar | Estado: Finalizado plazo solicitudes</description>
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279917PF001/</link>
@@ -1337,13 +1337,6 @@
       <pubDate>Thu, 12 Nov 2026 10:35:38 +0000</pubDate>
     </item>
     <item>
-      <title>274130GE009 — METODOLOGÍAS ACTIVAS EN EEOOII: GAMIFICACIÓN Y LUDIFICACIÓN, APRENDER EN MOVIMEINTO</title>
-      <description>41200042 - CEP Mairena del Alcor | Curso a Distancia | 11/12/2026 → 05/02/2027 | Dirigido a: Enseñanzas de regimen especial | Estado: Publicadas Listas Provisionales</description>
-      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274130GE009/</link>
-      <guid isPermaLink="false">274130GE009</guid>
-      <pubDate>Wed, 25 Nov 2026 23:27:19 +0000</pubDate>
-    </item>
-    <item>
       <title>271104FP002 — DISEÑO DE ESCAPARATISMO: TÉCNICAS Y SOFTWARE (HORARIO DE MAÑANA)</title>
       <description>11200011 - CEP Cádiz | Curso | 25/11/2026 → 29/01/2027 | Dirigido a: Form. profesional y art. plast. y diseño | Estado: Publicadas Listas Definitivas</description>
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271104FP002/</link>
@@ -1377,6 +1370,13 @@
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271408GE041/</link>
       <guid isPermaLink="false">271408GE041</guid>
       <pubDate>Tue, 03 Nov 2026 14:49:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>271408GE107 — ESP32 INICIACIÓN A LA PROGRAMACIÓN Y LOS SISTEMAS INTERACTIVOS (INICIACIÓN) II</title>
+      <description>14200010 - CEP Córdoba | Curso con Seguimiento | 09/12/2026 → 21/12/2026 | Dirigido a: Educación secundaria obligatoria | Estado: Publicadas Listas Definitivas</description>
+      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271408GE107/</link>
+      <guid isPermaLink="false">271408GE107</guid>
+      <pubDate>Fri, 27 Nov 2026 11:42:35 +0000</pubDate>
     </item>
     <item>
       <title>271408PR008 — RED PROVINCIAL PROFESIONALES COTUTORAS LSE</title>
@@ -1713,6 +1713,13 @@
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274130FP001/</link>
       <guid isPermaLink="false">274130FP001</guid>
       <pubDate>Wed, 25 Nov 2026 12:01:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>274130GE009 — METODOLOGÍAS ACTIVAS EN EEOOII: GAMIFICACIÓN Y LUDIFICACIÓN, APRENDER EN MOVIMEINTO</title>
+      <description>41200042 - CEP Mairena del Alcor | Curso a Distancia | 11/12/2026 → 05/02/2027 | Dirigido a: Enseñanzas de regimen especial | Estado: Publicadas Listas Definitivas</description>
+      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274130GE009/</link>
+      <guid isPermaLink="false">274130GE009</guid>
+      <pubDate>Wed, 25 Nov 2026 23:27:19 +0000</pubDate>
     </item>
     <item>
       <title>274132GE007 — ATENDIENDO A LA DIVERSIDAD EN EL AULA ORDINARIA</title>
