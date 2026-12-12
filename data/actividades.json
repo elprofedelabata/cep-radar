@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-12T03:55:45.744026+00:00",
-  "total": 317,
+  "generado": "2026-12-12T22:53:26.935448+00:00",
+  "total": 319,
   "actividades": [
     {
       "Código": "271104FEDAP033",
@@ -517,6 +517,18 @@
       "Dirigido a": "Form. profesional y art. plast. y diseño",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271812GE053/"
+    },
+    {
+      "Código": "271812GE065",
+      "Título": "EL APRENDIZAJE COOPERATIVO COMO METODOLOGÍA PARA APRENDER Y ENSEÑAR",
+      "CEP": "18200028 - CEP Motril",
+      "Modalidad": "Curso a Distancia",
+      "Estado": "Abierto plazo solicitudes",
+      "Inicio": "19/01/2027",
+      "Fin": "09/03/2027",
+      "Dirigido a": "Internivelar",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271812GE065/"
     },
     {
       "Código": "271813GE037",
@@ -1441,6 +1453,18 @@
       "Dirigido a": "Internivelar",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127ACT008/"
+    },
+    {
+      "Código": "274127ACT019",
+      "Título": "LA INVESTIGACIÓN LLEGA AL AULA: DIVULGACIÓN CIENTÍFICA EN PRIMERA PERSONA",
+      "CEP": "41200017 - CEP Sevilla",
+      "Modalidad": "Curso",
+      "Estado": "Abierto plazo solicitudes",
+      "Inicio": "13/01/2027",
+      "Fin": "03/02/2027",
+      "Dirigido a": "Internivelar",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127ACT019/"
     },
     {
       "Código": "274127AFP006",
