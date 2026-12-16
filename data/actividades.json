@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-15T14:32:19.050959+00:00",
-  "total": 370,
+  "generado": "2026-12-16T07:16:36.688575+00:00",
+  "total": 378,
   "actividades": [
     {
       "Código": "271104FEDAP033",
@@ -25,6 +25,18 @@
       "Dirigido a": "Equipos directivos",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271104FEDAP039/"
+    },
+    {
+      "Código": "271104FEDAP048",
+      "Título": "EL CARNAVAL DE CÁDIZ EN LA ESCUELA. SEGUNDA EDICIÓN",
+      "CEP": "11200011 - CEP Cádiz",
+      "Modalidad": "Curso",
+      "Estado": "Abierto plazo solicitudes",
+      "Inicio": "12/01/2027",
+      "Fin": "26/01/2027",
+      "Dirigido a": "Internivelar",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271104FEDAP048/"
     },
     {
       "Código": "271104FEDAP049",
@@ -157,18 +169,6 @@
       "Dirigido a": "Internivelar",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271106FEDAP006/"
-    },
-    {
-      "Código": "271106FEDAP008",
-      "Título": "JORNADAS PROVINCIALES PARA LA RED DE FORMACIÓN DE CÁDIZ 2026",
-      "CEP": "11200035 - CEP Villamartín",
-      "Modalidad": "Jornadas",
-      "Estado": "Abierto plazo solicitudes",
-      "Inicio": "17/12/2026",
-      "Fin": "17/12/2026",
-      "Dirigido a": "Asesorías de formación",
-      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271106FEDAP008/"
     },
     {
       "Código": "271106FEDAP018",
@@ -615,6 +615,18 @@
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271812GE041/"
     },
     {
+      "Código": "271812GE049",
+      "Título": "MANEJO POSITIVO DE LA CONDUCTA PROBLEMA EN EDUCACIÓN. NIVEL 1",
+      "CEP": "18200028 - CEP Motril",
+      "Modalidad": "Curso",
+      "Estado": "Abierto plazo solicitudes",
+      "Inicio": "02/02/2027",
+      "Fin": "11/02/2027",
+      "Dirigido a": "Internivelar",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271812GE049/"
+    },
+    {
       "Código": "271812GE052",
       "Título": "CUERPOS SANOS, MENTES ACTIVAS: GUÍA DE ERGONOMÍA PARA EL AULA",
       "CEP": "18200028 - CEP Motril",
@@ -649,6 +661,30 @@
       "Dirigido a": "Form. profesional y art. plast. y diseño",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271812GE054/"
+    },
+    {
+      "Código": "271812GE058",
+      "Título": "HERRAMIENTAS DIGITALES Y CANVA APLICADOS AL DUA: DISEÑO ÁGIL DE MATERIALES EN EDUCACIÓN INFANTIL 0-3 AÑOS",
+      "CEP": "18200028 - CEP Motril",
+      "Modalidad": "Curso Semipresencial",
+      "Estado": "Abierto plazo solicitudes",
+      "Inicio": "12/02/2027",
+      "Fin": "12/03/2027",
+      "Dirigido a": "Educación infantil",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271812GE058/"
+    },
+    {
+      "Código": "271812GE059",
+      "Título": "PREPARADOS PARA CUIDAR: CONTINUACIÓN DE PRIMEROS AUXILIOS Y EMERGENCIA SÍSMICA EN LA E.I. RÍO EBRO",
+      "CEP": "18200028 - CEP Motril",
+      "Modalidad": "Curso",
+      "Estado": "Abierto plazo solicitudes",
+      "Inicio": "18/01/2027",
+      "Fin": "28/01/2027",
+      "Dirigido a": "Educación infantil",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271812GE059/"
     },
     {
       "Código": "271812GE061",
@@ -697,6 +733,30 @@
       "Dirigido a": "Internivelar",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271812GE065/"
+    },
+    {
+      "Código": "271812GE066",
+      "Título": "INICIACIÓN AL PENSAMIENTO COMPUTACIONAL CON PYTHON",
+      "CEP": "18200028 - CEP Motril",
+      "Modalidad": "Curso a Distancia",
+      "Estado": "Abierto plazo solicitudes",
+      "Inicio": "28/01/2027",
+      "Fin": "03/03/2027",
+      "Dirigido a": "Internivelar",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271812GE066/"
+    },
+    {
+      "Código": "271812KPF210",
+      "Título": "GESTIÓN DE LA COMUNICACIÓN CON ISÉNECA E IPASEN",
+      "CEP": "18200028 - CEP Motril",
+      "Modalidad": "Curso a Distancia",
+      "Estado": "Abierto plazo solicitudes",
+      "Inicio": "22/01/2027",
+      "Fin": "23/02/2027",
+      "Dirigido a": "Internivelar",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271812KPF210/"
     },
     {
       "Código": "271813GE026",
@@ -915,6 +975,18 @@
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272318FP004/"
     },
     {
+      "Código": "272318FP006",
+      "Título": "EXTENSIÓN DE PESTAÑAS PELO A PELO Y VOLÚMENES RUSOS",
+      "CEP": "23200016 - CEP Jaén",
+      "Modalidad": "Curso",
+      "Estado": "Abierto plazo solicitudes",
+      "Inicio": "12/01/2027",
+      "Fin": "20/01/2027",
+      "Dirigido a": "Form. profesional y art. plast. y diseño",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272318FP006/"
+    },
+    {
       "Código": "272318FP007",
       "Título": "SOFTWARE RESOLUME",
       "CEP": "23200016 - CEP Jaén",
@@ -937,6 +1009,18 @@
       "Dirigido a": "Form. profesional y art. plast. y diseño",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272318FP011/"
+    },
+    {
+      "Código": "272318FP013",
+      "Título": "FISCALIDAD AVANZADA",
+      "CEP": "23200016 - CEP Jaén",
+      "Modalidad": "Curso Semipresencial",
+      "Estado": "Abierto plazo solicitudes",
+      "Inicio": "28/01/2027",
+      "Fin": "30/03/2027",
+      "Dirigido a": "Form. profesional y art. plast. y diseño",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272318FP013/"
     },
     {
       "Código": "272318GE029",
@@ -1629,7 +1713,7 @@
       "Modalidad": "Curso Semipresencial",
       "Estado": "Abierto plazo solicitudes",
       "Inicio": "14/01/2027",
-      "Fin": "22/02/2027",
+      "Fin": "23/02/2027",
       "Dirigido a": "Internivelar",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/27401GE042/"
@@ -2271,6 +2355,18 @@
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279910KPI441/"
     },
     {
+      "Código": "279912KPF582",
+      "Título": "GENERADOR DE SITUACIONES DE APRENDIZAJE A TRAVÉS DE INTELIGENCIA ARTIFICIAL",
+      "CEP": "18200028 - CEP Motril",
+      "Modalidad": "Curso a Distancia",
+      "Estado": "Abierto plazo solicitudes",
+      "Inicio": "22/01/2027",
+      "Fin": "01/04/2027",
+      "Dirigido a": "Internivelar",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279912KPF582/"
+    },
+    {
       "Código": "279913KPF493",
       "Título": "JEFATURA DE ESTUDIOS: ORGANIZACIÓN Y FUNCIONAMIENTO DE LOS CENTROS (INFANTIL Y PRIMARIA)",
       "CEP": "18200031 - CEP Guadix",
@@ -2389,18 +2485,6 @@
       "Dirigido a": "Internivelar",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279918PF582/"
-    },
-    {
-      "Código": "279918QPF248",
-      "Título": "FORMACIÓN MENTORA PARA LA DIRECCIÓN Y JEFATURA DE ESTUDIOS NOVEL DE CONSERVATORIOS DE MÚSICA, RÉGIMEN ESPECIAL Y ESCUELAS DE IDIOMAS",
-      "CEP": "23200016 - CEP Jaén",
-      "Modalidad": "Curso Semipresencial",
-      "Estado": "Abierto plazo solicitudes",
-      "Inicio": "16/12/2026",
-      "Fin": "18/06/2027",
-      "Dirigido a": "Equipos directivos",
-      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279918QPF248/"
     },
     {
       "Código": "279920KPF429",
@@ -2823,18 +2907,6 @@
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274132PR012/"
     },
     {
-      "Código": "279901KPF429",
-      "Título": "COMPETENCIA DIGITAL DOCENTE NIVEL B2",
-      "CEP": "04200019 - CEP Almería",
-      "Modalidad": "Curso a Distancia",
-      "Estado": "Finalizado plazo solicitudes",
-      "Inicio": "11/01/2027",
-      "Fin": "16/03/2027",
-      "Dirigido a": "Internivelar",
-      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279901KPF429/"
-    },
-    {
       "Código": "279902KPF429",
       "Título": "COMPETENCIA DIGITAL DOCENTE NIVEL B2",
       "CEP": "04200020 - CEP El Ejido",
@@ -2907,18 +2979,6 @@
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279914CI437/"
     },
     {
-      "Código": "279915KPF370",
-      "Título": "GUÍA Y TUTORIZACIÓN PARA LA PARTICIPACIÓN EN LA CONVOCATORIA  DE PROYECTOS DE INVESTIGACIÓN, INNOVACIÓN Y ELABORACIÓN DE MATERIALES",
-      "CEP": "21200013 - CEP Huelva - Isla Cristina",
-      "Modalidad": "Curso a Distancia",
-      "Estado": "Finalizado plazo solicitudes",
-      "Inicio": "11/01/2027",
-      "Fin": "26/02/2027",
-      "Dirigido a": "Comunidad educativa",
-      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279915KPF370/"
-    },
-    {
       "Código": "279916KPI441",
       "Título": "JORNADA DE FORMACIÓN CAMBRIDGE: CLIL METHODOLOGY AND PRACTICE",
       "CEP": "21200025 - CEP Bollullos - Valverde",
@@ -2989,18 +3049,6 @@
       "Dirigido a": "Internivelar",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279932KPI441/"
-    },
-    {
-      "Código": "279933FP020",
-      "Título": "CREACIÓN DE MATERIALES DIDÁCTICOS PARA FP MODALIDAD SEMIPRESENCIAL Y VIRTUAL: IA GENERATIVA, EXELEARNING 4.0x Y NUEVO ESTILO FPA-VS (1ª EDICIÓN)",
-      "CEP": "29020723 - CEP para la Innovación en Formación Profesional",
-      "Modalidad": "Curso a Distancia",
-      "Estado": "Finalizado plazo solicitudes",
-      "Inicio": "08/01/2027",
-      "Fin": "18/03/2027",
-      "Dirigido a": "Form. profesional y art. plast. y diseño",
-      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279933FP020/"
     },
     {
       "Código": "271104FEDAP027",
@@ -3255,6 +3303,18 @@
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279903KPF432/"
     },
     {
+      "Código": "279915KPF370",
+      "Título": "GUÍA Y TUTORIZACIÓN PARA LA PARTICIPACIÓN EN LA CONVOCATORIA  DE PROYECTOS DE INVESTIGACIÓN, INNOVACIÓN Y ELABORACIÓN DE MATERIALES",
+      "CEP": "21200013 - CEP Huelva - Isla Cristina",
+      "Modalidad": "Curso a Distancia",
+      "Estado": "Publicadas Listas Provisionales",
+      "Inicio": "11/01/2027",
+      "Fin": "26/02/2027",
+      "Dirigido a": "Comunidad educativa",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279915KPF370/"
+    },
+    {
       "Código": "279927KPF543",
       "Título": "JEFATURA DE ESTUDIOS: ORGANIZACIÓN Y FUNCIONAMIENTO (CONSERVATORIOS)",
       "CEP": "41200017 - CEP Sevilla",
@@ -3277,6 +3337,18 @@
       "Dirigido a": "Form. profesional y art. plast. y diseño",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279933FP014/"
+    },
+    {
+      "Código": "279933FP020",
+      "Título": "CREACIÓN DE MATERIALES DIDÁCTICOS PARA FP MODALIDAD SEMIPRESENCIAL Y VIRTUAL: IA GENERATIVA, EXELEARNING 4.0x Y NUEVO ESTILO FPA-VS (1ª EDICIÓN)",
+      "CEP": "29020723 - CEP para la Innovación en Formación Profesional",
+      "Modalidad": "Curso a Distancia",
+      "Estado": "Publicadas Listas Provisionales",
+      "Inicio": "08/01/2027",
+      "Fin": "18/03/2027",
+      "Dirigido a": "Form. profesional y art. plast. y diseño",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279933FP020/"
     },
     {
       "Código": "271104FEDAP012",
@@ -3337,6 +3409,18 @@
       "Dirigido a": "Enseñanzas de regimen especial",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271104KRE633/"
+    },
+    {
+      "Código": "271106FEDAP008",
+      "Título": "JORNADAS PROVINCIALES PARA LA RED DE FORMACIÓN DE CÁDIZ 2026",
+      "CEP": "11200035 - CEP Villamartín",
+      "Modalidad": "Jornadas",
+      "Estado": "Publicadas Listas Definitivas",
+      "Inicio": "17/12/2026",
+      "Fin": "17/12/2026",
+      "Dirigido a": "Asesorías de formación",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271106FEDAP008/"
     },
     {
       "Código": "271107FP001",
@@ -3687,30 +3771,6 @@
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/27403GE008/"
     },
     {
-      "Código": "274127ACT005",
-      "Título": "COMPUTACIÓN Y ROBÓTICA CON MICRO:BIT. NIVEL INICIAL",
-      "CEP": "41200017 - CEP Sevilla",
-      "Modalidad": "Curso",
-      "Estado": "Publicadas Listas Definitivas",
-      "Inicio": "10/11/2026",
-      "Fin": "25/11/2026",
-      "Dirigido a": "Educación secundaria obligatoria",
-      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127ACT005/"
-    },
-    {
-      "Código": "274127ACT036",
-      "Título": "CUADERNO DE CLASE DE SÉNECA PARA LA EVALUACIÓN COMPETENCIAL. SECUNDARIA Y BACHILLERATO. IES DOMÍNGUEZ ORTÍZ",
-      "CEP": "41200017 - CEP Sevilla",
-      "Modalidad": "Curso",
-      "Estado": "Publicadas Listas Definitivas",
-      "Inicio": "19/11/2026",
-      "Fin": "02/12/2026",
-      "Dirigido a": "Educación secundaria obligatoria",
-      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127ACT036/"
-    },
-    {
       "Código": "274127ARE003",
       "Título": "DRAMATURGIA APLICADA A LA CREACIÓN COREOGRÁFICA",
       "CEP": "41200017 - CEP Sevilla",
@@ -3819,6 +3879,18 @@
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274132GE007/"
     },
     {
+      "Código": "274132GE016",
+      "Título": "PROCEDIMIENTOS Y ACTUACIONES PARA LA MEJORA DE LAS COMPETENCIAS PROFESIONALES DE LA INSPECCIÓN EDUCATIVA.",
+      "CEP": "41200066 - CEP Lora del Río",
+      "Modalidad": "Curso",
+      "Estado": "Publicadas Listas Definitivas",
+      "Inicio": "17/12/2026",
+      "Fin": "20/06/2027",
+      "Dirigido a": "Inspección educativa",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274132GE016/"
+    },
+    {
       "Código": "279901KFP496",
       "Título": "PROYECTOS ERASMUS+ DE CORTA DURACIÓN KA122-VET 2027  (SECTOR FORMACIÓN PROFESIONAL)",
       "CEP": "04200019 - CEP Almería",
@@ -3829,6 +3901,18 @@
       "Dirigido a": "Internivelar",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279901KFP496/"
+    },
+    {
+      "Código": "279901KPF429",
+      "Título": "COMPETENCIA DIGITAL DOCENTE NIVEL B2",
+      "CEP": "04200019 - CEP Almería",
+      "Modalidad": "Curso a Distancia",
+      "Estado": "Publicadas Listas Definitivas",
+      "Inicio": "11/01/2027",
+      "Fin": "16/03/2027",
+      "Dirigido a": "Internivelar",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279901KPF429/"
     },
     {
       "Código": "279901KPF432",
@@ -4213,6 +4297,18 @@
       "Dirigido a": "Internivelar",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279918KPI546/"
+    },
+    {
+      "Código": "279918QPF248",
+      "Título": "FORMACIÓN MENTORA PARA LA DIRECCIÓN Y JEFATURA DE ESTUDIOS NOVEL DE CONSERVATORIOS DE MÚSICA, RÉGIMEN ESPECIAL Y ESCUELAS DE IDIOMAS",
+      "CEP": "23200016 - CEP Jaén",
+      "Modalidad": "Curso Semipresencial",
+      "Estado": "Publicadas Listas Definitivas",
+      "Inicio": "16/12/2026",
+      "Fin": "18/06/2027",
+      "Dirigido a": "Equipos directivos",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279918QPF248/"
     },
     {
       "Código": "279919KAV285",

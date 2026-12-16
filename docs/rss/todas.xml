@@ -5,7 +5,7 @@
     <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/</link>
     <description>Todas las actividades formativas de los CEP de Andalucía</description>
     <language>es</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:32:19 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:16:37 +0000</lastBuildDate>
     <item>
       <title>271104FEDAP033 — ENSEÑANZA DE LAS MATEMÁTICAS E IMPULSO AL RAZONAMIENTO MATEMÁTICO A TRAVÉS DE JUEGOS Y GAMIFICACIÓN</title>
       <description>11200011 - CEP Cádiz | Curso | 17/02/2027 → 03/03/2027 | Dirigido a: Educación secundaria obligatoria | Estado: Abierto plazo solicitudes</description>
@@ -19,6 +19,13 @@
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271104FEDAP039/</link>
       <guid isPermaLink="false">271104FEDAP039</guid>
       <pubDate>Sat, 12 Dec 2026 03:55:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>271104FEDAP048 — EL CARNAVAL DE CÁDIZ EN LA ESCUELA. SEGUNDA EDICIÓN</title>
+      <description>11200011 - CEP Cádiz | Curso | 12/01/2027 → 26/01/2027 | Dirigido a: Internivelar | Estado: Abierto plazo solicitudes</description>
+      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271104FEDAP048/</link>
+      <guid isPermaLink="false">271104FEDAP048</guid>
+      <pubDate>Wed, 16 Dec 2026 07:16:36 +0000</pubDate>
     </item>
     <item>
       <title>271104FEDAP049 — INTEGRACIÓN DE LA IA EN LA PRÁCTICA DOCENTE:GESTIÓN, COMUNICACIÓN, DUA Y  SITUACIONES DE APRENDIZAJES</title>
@@ -96,13 +103,6 @@
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271106FEDAP006/</link>
       <guid isPermaLink="false">271106FEDAP006</guid>
       <pubDate>Tue, 17 Nov 2026 16:39:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>271106FEDAP008 — JORNADAS PROVINCIALES PARA LA RED DE FORMACIÓN DE CÁDIZ 2026</title>
-      <description>11200035 - CEP Villamartín | Jornadas | 17/12/2026 → 17/12/2026 | Dirigido a: Asesorías de formación | Estado: Abierto plazo solicitudes</description>
-      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271106FEDAP008/</link>
-      <guid isPermaLink="false">271106FEDAP008</guid>
-      <pubDate>Thu, 03 Dec 2026 08:37:39 +0000</pubDate>
     </item>
     <item>
       <title>271106FEDAP018 — METODOLOGÍAS ACTIVAS PARA EL AULA DEL FUTURO Y ESCUELA 4.0 (EDUCACIÓN SECUNDARIA)</title>
@@ -364,6 +364,13 @@
       <pubDate>Mon, 14 Dec 2026 18:26:07 +0000</pubDate>
     </item>
     <item>
+      <title>271812GE049 — MANEJO POSITIVO DE LA CONDUCTA PROBLEMA EN EDUCACIÓN. NIVEL 1</title>
+      <description>18200028 - CEP Motril | Curso | 02/02/2027 → 11/02/2027 | Dirigido a: Internivelar | Estado: Abierto plazo solicitudes</description>
+      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271812GE049/</link>
+      <guid isPermaLink="false">271812GE049</guid>
+      <pubDate>Wed, 16 Dec 2026 07:16:36 +0000</pubDate>
+    </item>
+    <item>
       <title>271812GE052 — CUERPOS SANOS, MENTES ACTIVAS: GUÍA DE ERGONOMÍA PARA EL AULA</title>
       <description>18200028 - CEP Motril | Curso | 12/01/2027 → 19/02/2027 | Dirigido a: Internivelar | Estado: Abierto plazo solicitudes</description>
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271812GE052/</link>
@@ -383,6 +390,20 @@
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271812GE054/</link>
       <guid isPermaLink="false">271812GE054</guid>
       <pubDate>Mon, 14 Dec 2026 18:26:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>271812GE058 — HERRAMIENTAS DIGITALES Y CANVA APLICADOS AL DUA: DISEÑO ÁGIL DE MATERIALES EN EDUCACIÓN INFANTIL 0-3 AÑOS</title>
+      <description>18200028 - CEP Motril | Curso Semipresencial | 12/02/2027 → 12/03/2027 | Dirigido a: Educación infantil | Estado: Abierto plazo solicitudes</description>
+      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271812GE058/</link>
+      <guid isPermaLink="false">271812GE058</guid>
+      <pubDate>Wed, 16 Dec 2026 07:16:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>271812GE059 — PREPARADOS PARA CUIDAR: CONTINUACIÓN DE PRIMEROS AUXILIOS Y EMERGENCIA SÍSMICA EN LA E.I. RÍO EBRO</title>
+      <description>18200028 - CEP Motril | Curso | 18/01/2027 → 28/01/2027 | Dirigido a: Educación infantil | Estado: Abierto plazo solicitudes</description>
+      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271812GE059/</link>
+      <guid isPermaLink="false">271812GE059</guid>
+      <pubDate>Wed, 16 Dec 2026 07:16:36 +0000</pubDate>
     </item>
     <item>
       <title>271812GE061 — KIT DE HERRAMIENTAS DIGITALES PARA EL PROFESORADO II</title>
@@ -411,6 +432,20 @@
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271812GE065/</link>
       <guid isPermaLink="false">271812GE065</guid>
       <pubDate>Sat, 12 Dec 2026 22:53:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>271812GE066 — INICIACIÓN AL PENSAMIENTO COMPUTACIONAL CON PYTHON</title>
+      <description>18200028 - CEP Motril | Curso a Distancia | 28/01/2027 → 03/03/2027 | Dirigido a: Internivelar | Estado: Abierto plazo solicitudes</description>
+      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271812GE066/</link>
+      <guid isPermaLink="false">271812GE066</guid>
+      <pubDate>Wed, 16 Dec 2026 07:16:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>271812KPF210 — GESTIÓN DE LA COMUNICACIÓN CON ISÉNECA E IPASEN</title>
+      <description>18200028 - CEP Motril | Curso a Distancia | 22/01/2027 → 23/02/2027 | Dirigido a: Internivelar | Estado: Abierto plazo solicitudes</description>
+      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271812KPF210/</link>
+      <guid isPermaLink="false">271812KPF210</guid>
+      <pubDate>Wed, 16 Dec 2026 07:16:36 +0000</pubDate>
     </item>
     <item>
       <title>271813GE026 — LA PAREJA PEDAGÓGICA: DEL YO AL NOSOTROS. CODOCENCIA EN ACCIÓN</title>
@@ -539,6 +574,13 @@
       <pubDate>Fri, 04 Dec 2026 07:17:08 +0000</pubDate>
     </item>
     <item>
+      <title>272318FP006 — EXTENSIÓN DE PESTAÑAS PELO A PELO Y VOLÚMENES RUSOS</title>
+      <description>23200016 - CEP Jaén | Curso | 12/01/2027 → 20/01/2027 | Dirigido a: Form. profesional y art. plast. y diseño | Estado: Abierto plazo solicitudes</description>
+      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272318FP006/</link>
+      <guid isPermaLink="false">272318FP006</guid>
+      <pubDate>Wed, 16 Dec 2026 07:16:36 +0000</pubDate>
+    </item>
+    <item>
       <title>272318FP007 — SOFTWARE RESOLUME</title>
       <description>23200016 - CEP Jaén | Curso | 19/01/2027 → 18/02/2027 | Dirigido a: Form. profesional y art. plast. y diseño | Estado: Abierto plazo solicitudes</description>
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272318FP007/</link>
@@ -551,6 +593,13 @@
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272318FP011/</link>
       <guid isPermaLink="false">272318FP011</guid>
       <pubDate>Wed, 02 Dec 2026 03:54:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>272318FP013 — FISCALIDAD AVANZADA</title>
+      <description>23200016 - CEP Jaén | Curso Semipresencial | 28/01/2027 → 30/03/2027 | Dirigido a: Form. profesional y art. plast. y diseño | Estado: Abierto plazo solicitudes</description>
+      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272318FP013/</link>
+      <guid isPermaLink="false">272318FP013</guid>
+      <pubDate>Wed, 16 Dec 2026 07:16:36 +0000</pubDate>
     </item>
     <item>
       <title>272318GE029 — APRENDIZAJE-SERVICIO: EDUCACIÓN QUE TRANSFORMA VIDAS</title>
@@ -953,7 +1002,7 @@
     </item>
     <item>
       <title>27401GE042 — INTRODUCCIÓN AL APRENDIZAJE-SERVICIO: INCLUSIÓN EDUCATIVA, ALUMNADO MOTOR DE CAMBIO Y CREACIÓN DE ENTORNOS SOLIDARIOS</title>
-      <description>04200019 - CEP Almería | Curso Semipresencial | 14/01/2027 → 22/02/2027 | Dirigido a: Internivelar | Estado: Abierto plazo solicitudes</description>
+      <description>04200019 - CEP Almería | Curso Semipresencial | 14/01/2027 → 23/02/2027 | Dirigido a: Internivelar | Estado: Abierto plazo solicitudes</description>
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/27401GE042/</link>
       <guid isPermaLink="false">27401GE042</guid>
       <pubDate>Thu, 10 Dec 2026 01:15:16 +0000</pubDate>
@@ -1330,6 +1379,13 @@
       <pubDate>Fri, 04 Dec 2026 19:34:21 +0000</pubDate>
     </item>
     <item>
+      <title>279912KPF582 — GENERADOR DE SITUACIONES DE APRENDIZAJE A TRAVÉS DE INTELIGENCIA ARTIFICIAL</title>
+      <description>18200028 - CEP Motril | Curso a Distancia | 22/01/2027 → 01/04/2027 | Dirigido a: Internivelar | Estado: Abierto plazo solicitudes</description>
+      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279912KPF582/</link>
+      <guid isPermaLink="false">279912KPF582</guid>
+      <pubDate>Wed, 16 Dec 2026 07:16:36 +0000</pubDate>
+    </item>
+    <item>
       <title>279913KPF493 — JEFATURA DE ESTUDIOS: ORGANIZACIÓN Y FUNCIONAMIENTO DE LOS CENTROS (INFANTIL Y PRIMARIA)</title>
       <description>18200031 - CEP Guadix | Curso a Distancia | 18/01/2027 → 12/03/2027 | Dirigido a: Equipos directivos | Estado: Abierto plazo solicitudes</description>
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279913KPF493/</link>
@@ -1398,13 +1454,6 @@
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279918PF582/</link>
       <guid isPermaLink="false">279918PF582</guid>
       <pubDate>Thu, 10 Dec 2026 17:39:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>279918QPF248 — FORMACIÓN MENTORA PARA LA DIRECCIÓN Y JEFATURA DE ESTUDIOS NOVEL DE CONSERVATORIOS DE MÚSICA, RÉGIMEN ESPECIAL Y ESCUELAS DE IDIOMAS</title>
-      <description>23200016 - CEP Jaén | Curso Semipresencial | 16/12/2026 → 18/06/2027 | Dirigido a: Equipos directivos | Estado: Abierto plazo solicitudes</description>
-      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279918QPF248/</link>
-      <guid isPermaLink="false">279918QPF248</guid>
-      <pubDate>Thu, 26 Nov 2026 11:50:17 +0000</pubDate>
     </item>
     <item>
       <title>279920KPF429 — COMPETENCIA DIGITAL DOCENTE B2</title>
@@ -1652,13 +1701,6 @@
       <pubDate>Mon, 30 Nov 2026 12:52:57 +0000</pubDate>
     </item>
     <item>
-      <title>279901KPF429 — COMPETENCIA DIGITAL DOCENTE NIVEL B2</title>
-      <description>04200019 - CEP Almería | Curso a Distancia | 11/01/2027 → 16/03/2027 | Dirigido a: Internivelar | Estado: Finalizado plazo solicitudes</description>
-      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279901KPF429/</link>
-      <guid isPermaLink="false">279901KPF429</guid>
-      <pubDate>Wed, 02 Dec 2026 03:54:12 +0000</pubDate>
-    </item>
-    <item>
       <title>279902KPF429 — COMPETENCIA DIGITAL DOCENTE NIVEL B2</title>
       <description>04200020 - CEP El Ejido | Curso a Distancia | 11/01/2027 → 16/03/2027 | Dirigido a: Internivelar | Estado: Finalizado plazo solicitudes</description>
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279902KPF429/</link>
@@ -1701,13 +1743,6 @@
       <pubDate>Wed, 25 Nov 2026 12:01:42 +0000</pubDate>
     </item>
     <item>
-      <title>279915KPF370 — GUÍA Y TUTORIZACIÓN PARA LA PARTICIPACIÓN EN LA CONVOCATORIA  DE PROYECTOS DE INVESTIGACIÓN, INNOVACIÓN Y ELABORACIÓN DE MATERIALES</title>
-      <description>21200013 - CEP Huelva - Isla Cristina | Curso a Distancia | 11/01/2027 → 26/02/2027 | Dirigido a: Comunidad educativa | Estado: Finalizado plazo solicitudes</description>
-      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279915KPF370/</link>
-      <guid isPermaLink="false">279915KPF370</guid>
-      <pubDate>Wed, 02 Dec 2026 03:54:12 +0000</pubDate>
-    </item>
-    <item>
       <title>279916KPI441 — JORNADA DE FORMACIÓN CAMBRIDGE: CLIL METHODOLOGY AND PRACTICE</title>
       <description>21200025 - CEP Bollullos - Valverde | Curso a Distancia | 14/01/2027 → 04/03/2027 | Dirigido a: Internivelar | Estado: Finalizado plazo solicitudes</description>
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279916KPI441/</link>
@@ -1748,13 +1783,6 @@
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279932KPI441/</link>
       <guid isPermaLink="false">279932KPI441</guid>
       <pubDate>Fri, 04 Dec 2026 19:34:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>279933FP020 — CREACIÓN DE MATERIALES DIDÁCTICOS PARA FP MODALIDAD SEMIPRESENCIAL Y VIRTUAL: IA GENERATIVA, EXELEARNING 4.0x Y NUEVO ESTILO FPA-VS (1ª EDICIÓN)</title>
-      <description>29020723 - CEP para la Innovación en Formación Profesional | Curso a Distancia | 08/01/2027 → 18/03/2027 | Dirigido a: Form. profesional y art. plast. y diseño | Estado: Finalizado plazo solicitudes</description>
-      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279933FP020/</link>
-      <guid isPermaLink="false">279933FP020</guid>
-      <pubDate>Mon, 30 Nov 2026 12:52:57 +0000</pubDate>
     </item>
     <item>
       <title>271104FEDAP027 — II ENCUENTRO DE LA RED DE DOCENTES DE MÚSICA DE CÁDIZ</title>
@@ -1904,6 +1932,13 @@
       <pubDate>Wed, 02 Dec 2026 03:54:12 +0000</pubDate>
     </item>
     <item>
+      <title>279915KPF370 — GUÍA Y TUTORIZACIÓN PARA LA PARTICIPACIÓN EN LA CONVOCATORIA  DE PROYECTOS DE INVESTIGACIÓN, INNOVACIÓN Y ELABORACIÓN DE MATERIALES</title>
+      <description>21200013 - CEP Huelva - Isla Cristina | Curso a Distancia | 11/01/2027 → 26/02/2027 | Dirigido a: Comunidad educativa | Estado: Publicadas Listas Provisionales</description>
+      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279915KPF370/</link>
+      <guid isPermaLink="false">279915KPF370</guid>
+      <pubDate>Wed, 02 Dec 2026 03:54:12 +0000</pubDate>
+    </item>
+    <item>
       <title>279927KPF543 — JEFATURA DE ESTUDIOS: ORGANIZACIÓN Y FUNCIONAMIENTO (CONSERVATORIOS)</title>
       <description>41200017 - CEP Sevilla | Curso a Distancia | 12/01/2027 → 02/03/2027 | Dirigido a: Equipos directivos | Estado: Publicadas Listas Provisionales</description>
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279927KPF543/</link>
@@ -1916,6 +1951,13 @@
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279933FP014/</link>
       <guid isPermaLink="false">279933FP014</guid>
       <pubDate>Fri, 20 Nov 2026 10:51:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>279933FP020 — CREACIÓN DE MATERIALES DIDÁCTICOS PARA FP MODALIDAD SEMIPRESENCIAL Y VIRTUAL: IA GENERATIVA, EXELEARNING 4.0x Y NUEVO ESTILO FPA-VS (1ª EDICIÓN)</title>
+      <description>29020723 - CEP para la Innovación en Formación Profesional | Curso a Distancia | 08/01/2027 → 18/03/2027 | Dirigido a: Form. profesional y art. plast. y diseño | Estado: Publicadas Listas Provisionales</description>
+      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279933FP020/</link>
+      <guid isPermaLink="false">279933FP020</guid>
+      <pubDate>Mon, 30 Nov 2026 12:52:57 +0000</pubDate>
     </item>
     <item>
       <title>271104FEDAP012 — II JORNADAS REGIONALES ANDALUZAS DEL PROFESORADO DE CENTROS PENITENCIARIOS: AULAS QUE TRANSFORMAN</title>
@@ -1951,6 +1993,13 @@
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271104KRE633/</link>
       <guid isPermaLink="false">271104KRE633</guid>
       <pubDate>Mon, 09 Nov 2026 10:50:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>271106FEDAP008 — JORNADAS PROVINCIALES PARA LA RED DE FORMACIÓN DE CÁDIZ 2026</title>
+      <description>11200035 - CEP Villamartín | Jornadas | 17/12/2026 → 17/12/2026 | Dirigido a: Asesorías de formación | Estado: Publicadas Listas Definitivas</description>
+      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271106FEDAP008/</link>
+      <guid isPermaLink="false">271106FEDAP008</guid>
+      <pubDate>Thu, 03 Dec 2026 08:37:39 +0000</pubDate>
     </item>
     <item>
       <title>271107FP001 — DISEÑO E IMPLEMENTACIÓN DEL PROYECTO INTERMODULAR EN FORMACIÓN PROFESIONAL</title>
@@ -2156,20 +2205,6 @@
       <pubDate>Mon, 05 Oct 2026 18:56:30 +0000</pubDate>
     </item>
     <item>
-      <title>274127ACT005 — COMPUTACIÓN Y ROBÓTICA CON MICRO:BIT. NIVEL INICIAL</title>
-      <description>41200017 - CEP Sevilla | Curso | 10/11/2026 → 25/11/2026 | Dirigido a: Educación secundaria obligatoria | Estado: Publicadas Listas Definitivas</description>
-      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127ACT005/</link>
-      <guid isPermaLink="false">274127ACT005</guid>
-      <pubDate>Tue, 13 Oct 2026 13:05:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>274127ACT036 — CUADERNO DE CLASE DE SÉNECA PARA LA EVALUACIÓN COMPETENCIAL. SECUNDARIA Y BACHILLERATO. IES DOMÍNGUEZ ORTÍZ</title>
-      <description>41200017 - CEP Sevilla | Curso | 19/11/2026 → 02/12/2026 | Dirigido a: Educación secundaria obligatoria | Estado: Publicadas Listas Definitivas</description>
-      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127ACT036/</link>
-      <guid isPermaLink="false">274127ACT036</guid>
-      <pubDate>Fri, 13 Nov 2026 18:20:49 +0000</pubDate>
-    </item>
-    <item>
       <title>274127ARE003 — DRAMATURGIA APLICADA A LA CREACIÓN COREOGRÁFICA</title>
       <description>41200017 - CEP Sevilla | Curso | 14/12/2026 → 17/12/2026 | Dirigido a: Enseñanzas de regimen especial | Estado: Publicadas Listas Definitivas</description>
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127ARE003/</link>
@@ -2233,11 +2268,25 @@
       <pubDate>Wed, 21 Oct 2026 14:44:19 +0000</pubDate>
     </item>
     <item>
+      <title>274132GE016 — PROCEDIMIENTOS Y ACTUACIONES PARA LA MEJORA DE LAS COMPETENCIAS PROFESIONALES DE LA INSPECCIÓN EDUCATIVA.</title>
+      <description>41200066 - CEP Lora del Río | Curso | 17/12/2026 → 20/06/2027 | Dirigido a: Inspección educativa | Estado: Publicadas Listas Definitivas</description>
+      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274132GE016/</link>
+      <guid isPermaLink="false">274132GE016</guid>
+      <pubDate>Wed, 16 Dec 2026 07:16:36 +0000</pubDate>
+    </item>
+    <item>
       <title>279901KFP496 — PROYECTOS ERASMUS+ DE CORTA DURACIÓN KA122-VET 2027  (SECTOR FORMACIÓN PROFESIONAL)</title>
       <description>04200019 - CEP Almería | Curso Semipresencial | 21/12/2026 → 15/02/2027 | Dirigido a: Internivelar | Estado: Publicadas Listas Definitivas</description>
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279901KFP496/</link>
       <guid isPermaLink="false">279901KFP496</guid>
       <pubDate>Thu, 26 Nov 2026 23:27:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>279901KPF429 — COMPETENCIA DIGITAL DOCENTE NIVEL B2</title>
+      <description>04200019 - CEP Almería | Curso a Distancia | 11/01/2027 → 16/03/2027 | Dirigido a: Internivelar | Estado: Publicadas Listas Definitivas</description>
+      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279901KPF429/</link>
+      <guid isPermaLink="false">279901KPF429</guid>
+      <pubDate>Wed, 02 Dec 2026 03:54:12 +0000</pubDate>
     </item>
     <item>
       <title>279901KPF432 — COMPETENCIA DIGITAL DOCENTE NIVEL B1</title>
@@ -2461,6 +2510,13 @@
       <description>23200016 - CEP Jaén | Curso Semipresencial | 21/12/2026 → 15/02/2027 | Dirigido a: Internivelar | Estado: Publicadas Listas Definitivas</description>
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279918KPI546/</link>
       <guid isPermaLink="false">279918KPI546</guid>
+      <pubDate>Thu, 26 Nov 2026 11:50:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>279918QPF248 — FORMACIÓN MENTORA PARA LA DIRECCIÓN Y JEFATURA DE ESTUDIOS NOVEL DE CONSERVATORIOS DE MÚSICA, RÉGIMEN ESPECIAL Y ESCUELAS DE IDIOMAS</title>
+      <description>23200016 - CEP Jaén | Curso Semipresencial | 16/12/2026 → 18/06/2027 | Dirigido a: Equipos directivos | Estado: Publicadas Listas Definitivas</description>
+      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279918QPF248/</link>
+      <guid isPermaLink="false">279918QPF248</guid>
       <pubDate>Thu, 26 Nov 2026 11:50:17 +0000</pubDate>
     </item>
     <item>
