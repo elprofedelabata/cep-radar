@@ -5,7 +5,7 @@
     <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/</link>
     <description>Todas las actividades formativas de los CEP de Andalucía</description>
     <language>es</language>
-    <lastBuildDate>Thu, 17 Dec 2026 17:02:57 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 22:39:28 +0000</lastBuildDate>
     <item>
       <title>271104FEDAP033 — ENSEÑANZA DE LAS MATEMÁTICAS E IMPULSO AL RAZONAMIENTO MATEMÁTICO A TRAVÉS DE JUEGOS Y GAMIFICACIÓN</title>
       <description>11200011 - CEP Cádiz | Curso | 17/02/2027 → 03/03/2027 | Dirigido a: Educación secundaria obligatoria | Estado: Abierto plazo solicitudes</description>
@@ -182,6 +182,13 @@
       <pubDate>Tue, 15 Dec 2026 14:32:19 +0000</pubDate>
     </item>
     <item>
+      <title>271408IP007 — AFINANDO LA RESPUESTA EDUCATIVA: UN ITINERARIO PRÁCTICO Y EMOCIONAL POR LAS ALTAS CAPACIDADES EN EL CONSERVATORIO</title>
+      <description>14200010 - CEP Córdoba | Curso | 19/01/2027 → 21/01/2027 | Dirigido a: Enseñanzas de regimen especial | Estado: Abierto plazo solicitudes</description>
+      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271408IP007/</link>
+      <guid isPermaLink="false">271408IP007</guid>
+      <pubDate>Thu, 17 Dec 2026 22:39:27 +0000</pubDate>
+    </item>
+    <item>
       <title>271409GE017 — SÁCALE PARTIDO A TU PANEL</title>
       <description>14200022 - CEP Peñarroya-Pueblonuevo | Curso | 17/11/2026 → 19/01/2027 | Dirigido a: Internivelar | Estado: Abierto plazo solicitudes</description>
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271409GE017/</link>
@@ -299,6 +306,13 @@
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271811GE094/</link>
       <guid isPermaLink="false">271811GE094</guid>
       <pubDate>Mon, 09 Nov 2026 21:16:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>271811GE097 — ESCENOTECNIA APLICADA A LA DANZA: ILUMINACIÓN PARA LA CREACIÓN DE ESPECTÁCULOS VIVOS</title>
+      <description>18200016 - CEP Granada | Curso | 14/01/2027 → 01/02/2027 | Dirigido a: Enseñanzas de regimen especial | Estado: Abierto plazo solicitudes</description>
+      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271811GE097/</link>
+      <guid isPermaLink="false">271811GE097</guid>
+      <pubDate>Thu, 17 Dec 2026 22:39:27 +0000</pubDate>
     </item>
     <item>
       <title>271811GE099 — ÓPERA KIDS: PREPARACIÓN DE LA ÓPERA PARTICIPATIVA ''TURANDOT. ENIGMAS EN EL MUSEO''</title>
@@ -1624,13 +1638,6 @@
       <pubDate>Tue, 15 Dec 2026 14:32:19 +0000</pubDate>
     </item>
     <item>
-      <title>279920KPI635 — LA INTERNACIONALIZACIÓN EN EL AULA DE LOS CENTROS DE SECUNDARIA Y BACHILLERATO</title>
-      <description>23200031 - CEP Úbeda | Curso Semipresencial | 11/01/2027 → 10/03/2027 | Dirigido a: Internivelar | Estado: Abierto plazo solicitudes</description>
-      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279920KPI635/</link>
-      <guid isPermaLink="false">279920KPI635</guid>
-      <pubDate>Thu, 03 Dec 2026 08:37:39 +0000</pubDate>
-    </item>
-    <item>
       <title>279920PF582 — GENERADOR DE SITUACIONES DE APRENDIZAJE A TRAVÉS DE INTELIGENCIA ARTIFICIAL</title>
       <description>23200031 - CEP Úbeda | Curso a Distancia | 15/01/2027 → 15/03/2027 | Dirigido a: Internivelar | Estado: Abierto plazo solicitudes</description>
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279920PF582/</link>
@@ -1841,6 +1848,13 @@
       <pubDate>Thu, 03 Dec 2026 08:37:39 +0000</pubDate>
     </item>
     <item>
+      <title>279920KPI635 — LA INTERNACIONALIZACIÓN EN EL AULA DE LOS CENTROS DE SECUNDARIA Y BACHILLERATO</title>
+      <description>23200031 - CEP Úbeda | Curso Semipresencial | 11/01/2027 → 10/03/2027 | Dirigido a: Internivelar | Estado: Finalizado plazo solicitudes</description>
+      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279920KPI635/</link>
+      <guid isPermaLink="false">279920KPI635</guid>
+      <pubDate>Thu, 03 Dec 2026 08:37:39 +0000</pubDate>
+    </item>
+    <item>
       <title>279924KPF617 — FORMACIÓN EN FOTOPROTECCIÓN PARA EL PROFESORADO</title>
       <description>29200038 - CEP Ronda | Curso a Distancia | 11/01/2027 → 12/02/2027 | Dirigido a: Internivelar | Estado: Finalizado plazo solicitudes</description>
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279924KPF617/</link>
@@ -1853,13 +1867,6 @@
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271104FEDAP027/</link>
       <guid isPermaLink="false">271104FEDAP027</guid>
       <pubDate>Tue, 23 Jun 2026 12:27:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>271104FP001 — NEXO FP: La IA que transforma el mundo profesional (1ª PARTE)</title>
-      <description>11200011 - CEP Cádiz | Curso Semipresencial | 14/01/2027 → 20/01/2027 | Dirigido a: Form. profesional y art. plast. y diseño | Estado: Publicadas Listas Provisionales</description>
-      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271104FP001/</link>
-      <guid isPermaLink="false">271104FP001</guid>
-      <pubDate>Mon, 30 Nov 2026 12:52:57 +0000</pubDate>
     </item>
     <item>
       <title>271104FP006 — CUADERNO DE SÉNECA PARA FP</title>
@@ -2126,6 +2133,13 @@
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271104FEDAP036/</link>
       <guid isPermaLink="false">271104FEDAP036</guid>
       <pubDate>Wed, 28 Oct 2026 16:19:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>271104FP001 — NEXO FP: La IA que transforma el mundo profesional (1ª PARTE)</title>
+      <description>11200011 - CEP Cádiz | Curso Semipresencial | 14/01/2027 → 20/01/2027 | Dirigido a: Form. profesional y art. plast. y diseño | Estado: Publicadas Listas Definitivas</description>
+      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271104FP001/</link>
+      <guid isPermaLink="false">271104FP001</guid>
+      <pubDate>Mon, 30 Nov 2026 12:52:57 +0000</pubDate>
     </item>
     <item>
       <title>271104FP002 — DISEÑO DE ESCAPARATISMO: TÉCNICAS Y SOFTWARE (HORARIO DE MAÑANA)</title>

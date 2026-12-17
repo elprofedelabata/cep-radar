@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-17T17:02:57.392911+00:00",
-  "total": 398,
+  "generado": "2026-12-17T22:39:27.897569+00:00",
+  "total": 400,
   "actividades": [
     {
       "Código": "271104FEDAP033",
@@ -303,6 +303,18 @@
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271408IP003/"
     },
     {
+      "Código": "271408IP007",
+      "Título": "AFINANDO LA RESPUESTA EDUCATIVA: UN ITINERARIO PRÁCTICO Y EMOCIONAL POR LAS ALTAS CAPACIDADES EN EL CONSERVATORIO",
+      "CEP": "14200010 - CEP Córdoba",
+      "Modalidad": "Curso",
+      "Estado": "Abierto plazo solicitudes",
+      "Inicio": "19/01/2027",
+      "Fin": "21/01/2027",
+      "Dirigido a": "Enseñanzas de regimen especial",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271408IP007/"
+    },
+    {
       "Código": "271409GE017",
       "Título": "SÁCALE PARTIDO A TU PANEL",
       "CEP": "14200022 - CEP Peñarroya-Pueblonuevo",
@@ -505,6 +517,18 @@
       "Dirigido a": "Internivelar",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271811GE094/"
+    },
+    {
+      "Código": "271811GE097",
+      "Título": "ESCENOTECNIA APLICADA A LA DANZA: ILUMINACIÓN PARA LA CREACIÓN DE ESPECTÁCULOS VIVOS",
+      "CEP": "18200016 - CEP Granada",
+      "Modalidad": "Curso",
+      "Estado": "Abierto plazo solicitudes",
+      "Inicio": "14/01/2027",
+      "Fin": "01/02/2027",
+      "Dirigido a": "Enseñanzas de regimen especial",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271811GE097/"
     },
     {
       "Código": "271811GE099",
@@ -2775,18 +2799,6 @@
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279920KPF494/"
     },
     {
-      "Código": "279920KPI635",
-      "Título": "LA INTERNACIONALIZACIÓN EN EL AULA DE LOS CENTROS DE SECUNDARIA Y BACHILLERATO",
-      "CEP": "23200031 - CEP Úbeda",
-      "Modalidad": "Curso Semipresencial",
-      "Estado": "Abierto plazo solicitudes",
-      "Inicio": "11/01/2027",
-      "Fin": "10/03/2027",
-      "Dirigido a": "Internivelar",
-      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279920KPI635/"
-    },
-    {
       "Código": "279920PF582",
       "Título": "GENERADOR DE SITUACIONES DE APRENDIZAJE A TRAVÉS DE INTELIGENCIA ARTIFICIAL",
       "CEP": "23200031 - CEP Úbeda",
@@ -3147,6 +3159,18 @@
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279920KPF571/"
     },
     {
+      "Código": "279920KPI635",
+      "Título": "LA INTERNACIONALIZACIÓN EN EL AULA DE LOS CENTROS DE SECUNDARIA Y BACHILLERATO",
+      "CEP": "23200031 - CEP Úbeda",
+      "Modalidad": "Curso Semipresencial",
+      "Estado": "Finalizado plazo solicitudes",
+      "Inicio": "11/01/2027",
+      "Fin": "10/03/2027",
+      "Dirigido a": "Internivelar",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279920KPI635/"
+    },
+    {
       "Código": "279924KPF617",
       "Título": "FORMACIÓN EN FOTOPROTECCIÓN PARA EL PROFESORADO",
       "CEP": "29200038 - CEP Ronda",
@@ -3169,18 +3193,6 @@
       "Dirigido a": "Internivelar",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271104FEDAP027/"
-    },
-    {
-      "Código": "271104FP001",
-      "Título": "NEXO FP: La IA que transforma el mundo profesional (1ª PARTE)",
-      "CEP": "11200011 - CEP Cádiz",
-      "Modalidad": "Curso Semipresencial",
-      "Estado": "Publicadas Listas Provisionales",
-      "Inicio": "14/01/2027",
-      "Fin": "20/01/2027",
-      "Dirigido a": "Form. profesional y art. plast. y diseño",
-      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271104FP001/"
     },
     {
       "Código": "271104FP006",
@@ -3637,6 +3649,18 @@
       "Dirigido a": "Internivelar",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271104FEDAP036/"
+    },
+    {
+      "Código": "271104FP001",
+      "Título": "NEXO FP: La IA que transforma el mundo profesional (1ª PARTE)",
+      "CEP": "11200011 - CEP Cádiz",
+      "Modalidad": "Curso Semipresencial",
+      "Estado": "Publicadas Listas Definitivas",
+      "Inicio": "14/01/2027",
+      "Fin": "20/01/2027",
+      "Dirigido a": "Form. profesional y art. plast. y diseño",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271104FP001/"
     },
     {
       "Código": "271104FP002",
