@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-19T15:40:18.367227+00:00",
+  "generado": "2026-12-19T21:51:13.479617+00:00",
   "total": 403,
   "actividades": [
     {
@@ -169,18 +169,6 @@
       "Dirigido a": "Form. profesional y art. plast. y diseño",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271105FP102/"
-    },
-    {
-      "Código": "271105FSE001",
-      "Título": "EVALUACIÓN E INTERVENCIÓN CON ALUMNADO TEA",
-      "CEP": "11200023 - CEP Jerez de la Frontera",
-      "Modalidad": "Curso a Distancia",
-      "Estado": "Abierto plazo solicitudes",
-      "Inicio": "20/01/2027",
-      "Fin": "08/03/2027",
-      "Dirigido a": "Internivelar",
-      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271105FSE001/"
     },
     {
       "Código": "271106FEDAP006",
@@ -1647,18 +1635,6 @@
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272922GE128/"
     },
     {
-      "Código": "272922KPF429",
-      "Título": "COMPETENCIA DIGITAL DOCENTE NIVEL B2",
-      "CEP": "29200014 - CEP Málaga",
-      "Modalidad": "Curso a Distancia",
-      "Estado": "Abierto plazo solicitudes",
-      "Inicio": "18/01/2027",
-      "Fin": "18/03/2027",
-      "Dirigido a": "Internivelar",
-      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272922KPF429/"
-    },
-    {
       "Código": "272923FP154",
       "Título": "TAPICERÍA ESENCIAL: TÉCNICAS BASE Y APLICACIÓN DIDÁCTICA EN EL AULA DE F.P.",
       "CEP": "29200026 - CEP Marbella - Coín",
@@ -2607,6 +2583,18 @@
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279903QPI442/"
     },
     {
+      "Código": "279905KCOE146",
+      "Título": "EVALUACIÓN E INTERVENCIÓN EDUCATIVA PARA ALUMNADO TEA",
+      "CEP": "11200023 - CEP Jerez de la Frontera",
+      "Modalidad": "Curso a Distancia",
+      "Estado": "Abierto plazo solicitudes",
+      "Inicio": "20/01/2027",
+      "Fin": "08/03/2027",
+      "Dirigido a": "Internivelar",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279905KCOE146/"
+    },
+    {
       "Código": "279906KPF230",
       "Título": "GESTIÓN ECONÓMICA PARA SECRETARÍAS",
       "CEP": "11200035 - CEP Villamartín",
@@ -2989,6 +2977,18 @@
       "Dirigido a": "Internivelar",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272922GE073/"
+    },
+    {
+      "Código": "272922KPF429",
+      "Título": "COMPETENCIA DIGITAL DOCENTE NIVEL B2",
+      "CEP": "29200014 - CEP Málaga",
+      "Modalidad": "Curso a Distancia",
+      "Estado": "Finalizado plazo solicitudes",
+      "Inicio": "18/01/2027",
+      "Fin": "18/03/2027",
+      "Dirigido a": "Internivelar",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272922KPF429/"
     },
     {
       "Código": "272922KPF432",
