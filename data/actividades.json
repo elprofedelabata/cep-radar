@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-19T08:52:01.457065+00:00",
+  "generado": "2026-12-19T15:40:18.367227+00:00",
   "total": 403,
   "actividades": [
     {
@@ -1659,30 +1659,6 @@
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272922KPF429/"
     },
     {
-      "Código": "272922KPF432",
-      "Título": "COMPETENCIA DIGITAL DOCENTE NIVEL B1",
-      "CEP": "29200014 - CEP Málaga",
-      "Modalidad": "Curso a Distancia",
-      "Estado": "Abierto plazo solicitudes",
-      "Inicio": "18/01/2027",
-      "Fin": "18/03/2027",
-      "Dirigido a": "Internivelar",
-      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272922KPF432/"
-    },
-    {
-      "Código": "272922QPF429",
-      "Título": "COMPETENCIA DIGITAL DOCENTE NIVEL B2 PARA CENTROS CONCERTADOS",
-      "CEP": "29200014 - CEP Málaga",
-      "Modalidad": "Curso a Distancia",
-      "Estado": "Abierto plazo solicitudes",
-      "Inicio": "18/01/2027",
-      "Fin": "18/03/2027",
-      "Dirigido a": "Internivelar",
-      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272922QPF429/"
-    },
-    {
       "Código": "272923FP154",
       "Título": "TAPICERÍA ESENCIAL: TÉCNICAS BASE Y APLICACIÓN DIDÁCTICA EN EL AULA DE F.P.",
       "CEP": "29200026 - CEP Marbella - Coín",
@@ -2847,18 +2823,6 @@
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279923KPF429/"
     },
     {
-      "Código": "279926KPF429",
-      "Título": "COMPETENCIA DIGITAL DOCENTE NIVEL B2",
-      "CEP": "29200051 - CEP Vélez-Málaga",
-      "Modalidad": "Curso a Distancia",
-      "Estado": "Abierto plazo solicitudes",
-      "Inicio": "18/01/2027",
-      "Fin": "18/03/2027",
-      "Dirigido a": "Internivelar",
-      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279926KPF429/"
-    },
-    {
       "Código": "279928KPF230",
       "Título": "GESTIÓN ECONÓMICA PARA SECRETARÍAS",
       "CEP": "41200029 - CEP Castilleja de la Cuesta",
@@ -3027,16 +2991,28 @@
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272922GE073/"
     },
     {
-      "Código": "279913KPF617",
-      "Título": "FORMACIÓN EN FOTOPROTECCIÓN PARA EL PROFESORADO",
-      "CEP": "18200031 - CEP Guadix",
+      "Código": "272922KPF432",
+      "Título": "COMPETENCIA DIGITAL DOCENTE NIVEL B1",
+      "CEP": "29200014 - CEP Málaga",
       "Modalidad": "Curso a Distancia",
       "Estado": "Finalizado plazo solicitudes",
-      "Inicio": "11/01/2027",
-      "Fin": "12/02/2027",
+      "Inicio": "18/01/2027",
+      "Fin": "18/03/2027",
       "Dirigido a": "Internivelar",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279913KPF617/"
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272922KPF432/"
+    },
+    {
+      "Código": "272922QPF429",
+      "Título": "COMPETENCIA DIGITAL DOCENTE NIVEL B2 PARA CENTROS CONCERTADOS",
+      "CEP": "29200014 - CEP Málaga",
+      "Modalidad": "Curso a Distancia",
+      "Estado": "Finalizado plazo solicitudes",
+      "Inicio": "18/01/2027",
+      "Fin": "18/03/2027",
+      "Dirigido a": "Internivelar",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272922QPF429/"
     },
     {
       "Código": "279917PF001",
@@ -3073,6 +3049,18 @@
       "Dirigido a": "Internivelar",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279923KPF432/"
+    },
+    {
+      "Código": "279926KPF429",
+      "Título": "COMPETENCIA DIGITAL DOCENTE NIVEL B2",
+      "CEP": "29200051 - CEP Vélez-Málaga",
+      "Modalidad": "Curso a Distancia",
+      "Estado": "Finalizado plazo solicitudes",
+      "Inicio": "18/01/2027",
+      "Fin": "18/03/2027",
+      "Dirigido a": "Internivelar",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279926KPF429/"
     },
     {
       "Código": "271104FEDAP027",
@@ -3397,6 +3385,18 @@
       "Dirigido a": "Internivelar",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279908KPF617/"
+    },
+    {
+      "Código": "279913KPF617",
+      "Título": "FORMACIÓN EN FOTOPROTECCIÓN PARA EL PROFESORADO",
+      "CEP": "18200031 - CEP Guadix",
+      "Modalidad": "Curso a Distancia",
+      "Estado": "Publicadas Listas Provisionales",
+      "Inicio": "11/01/2027",
+      "Fin": "12/02/2027",
+      "Dirigido a": "Internivelar",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279913KPF617/"
     },
     {
       "Código": "279915KPF617",
