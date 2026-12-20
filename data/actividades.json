@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-20T08:58:05.489823+00:00",
+  "generado": "2026-12-20T15:56:05.211999+00:00",
   "total": 403,
   "actividades": [
     {
@@ -3327,18 +3327,6 @@
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127PRI012/"
     },
     {
-      "Código": "274132PR012",
-      "Título": "FORMACIÓN PARA COORDINADORES Y COORDINADORAS DEL PLAN DE SALUD LABORAL Y PREVENCIÓN DE RIESGOS LABORALES",
-      "CEP": "41200066 - CEP Lora del Río",
-      "Modalidad": "Otros",
-      "Estado": "Publicadas Listas Provisionales",
-      "Inicio": "12/01/2027",
-      "Fin": "10/03/2027",
-      "Dirigido a": "Internivelar",
-      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274132PR012/"
-    },
-    {
       "Código": "279902KPF617",
       "Título": "FORMACIÓN EN FOTOPROTECCIÓN PARA EL PROFESORADO",
       "CEP": "04200020 - CEP El Ejido",
@@ -4153,6 +4141,18 @@
       "Dirigido a": "Inspección educativa",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274132GE016/"
+    },
+    {
+      "Código": "274132PR012",
+      "Título": "FORMACIÓN PARA COORDINADORES Y COORDINADORAS DEL PLAN DE SALUD LABORAL Y PREVENCIÓN DE RIESGOS LABORALES",
+      "CEP": "41200066 - CEP Lora del Río",
+      "Modalidad": "Otros",
+      "Estado": "Publicadas Listas Definitivas",
+      "Inicio": "12/01/2027",
+      "Fin": "10/03/2027",
+      "Dirigido a": "Internivelar",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274132PR012/"
     },
     {
       "Código": "279901KFP496",
