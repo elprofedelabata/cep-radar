@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-21T20:01:55.481473+00:00",
-  "total": 419,
+  "generado": "2026-12-22T03:39:44.073120+00:00",
+  "total": 421,
   "actividades": [
     {
       "Código": "271104FEDAP033",
@@ -1371,6 +1371,18 @@
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272319GE023/"
     },
     {
+      "Código": "272319GE026",
+      "Título": "ELABORACIÓN, CALIDAD Y CARACTERIZACIÓN DE LOS ACEITES DE  OLIVA VÍRGENES",
+      "CEP": "23200028 - CEP Linares - Andújar",
+      "Modalidad": "Curso",
+      "Estado": "Abierto plazo solicitudes",
+      "Inicio": "26/01/2027",
+      "Fin": "16/02/2027",
+      "Dirigido a": "Form. profesional y art. plast. y diseño",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272319GE026/"
+    },
+    {
       "Código": "272319KAV510",
       "Título": "USO DE LA PLATAFORMA MOODLE CENTROS. NIVEL INICIAL",
       "CEP": "23200028 - CEP Linares - Andújar",
@@ -1729,6 +1741,18 @@
       "Dirigido a": "Educación infantil",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272923GE102/"
+    },
+    {
+      "Código": "272924GE202",
+      "Título": "ACROBACIA AÉREA, CIRCO Y EDUCACIÓN FÍSICA",
+      "CEP": "29200038 - CEP Ronda",
+      "Modalidad": "Curso",
+      "Estado": "Abierto plazo solicitudes",
+      "Inicio": "21/01/2027",
+      "Fin": "28/01/2027",
+      "Dirigido a": "Internivelar",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272924GE202/"
     },
     {
       "Código": "272925GE409",
