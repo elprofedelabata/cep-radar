@@ -5,7 +5,7 @@
     <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/</link>
     <description>Todas las actividades formativas de los CEP de Andalucía</description>
     <language>es</language>
-    <lastBuildDate>Tue, 22 Dec 2026 14:45:56 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:39:36 +0000</lastBuildDate>
     <item>
       <title>271104FEDAP033 — ENSEÑANZA DE LAS MATEMÁTICAS E IMPULSO AL RAZONAMIENTO MATEMÁTICO A TRAVÉS DE JUEGOS Y GAMIFICACIÓN</title>
       <description>11200011 - CEP Cádiz | Curso | 17/02/2027 → 03/03/2027 | Dirigido a: Educación secundaria obligatoria | Estado: Abierto plazo solicitudes</description>
@@ -630,13 +630,6 @@
       <pubDate>Fri, 04 Dec 2026 07:17:08 +0000</pubDate>
     </item>
     <item>
-      <title>272116GE108 — DISEÑO UNIVERSAL PARA EL APRENDIZAJE (DUA) EN EL AULA Y EN EL CENTRO: COMPETENCIA LECTORA, COMPETENCIA MATEMÁTICA Y CONVIVENCIA EN LOS PATIOS</title>
-      <description>21200025 - CEP Bollullos - Valverde | Curso | 12/01/2027 → 03/03/2027 | Dirigido a: Internivelar | Estado: Abierto plazo solicitudes</description>
-      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272116GE108/</link>
-      <guid isPermaLink="false">272116GE108</guid>
-      <pubDate>Thu, 17 Dec 2026 17:02:57 +0000</pubDate>
-    </item>
-    <item>
       <title>272116GE110 — JORNADAS DE FORMACIÓN PROFESIONAL: LA FASE DE FORMACIÓN EN EMPRESA U ORGANISMO EQUIPARADO Y LA EVALUACIÓN. NIVEL INICIAL</title>
       <description>21200025 - CEP Bollullos - Valverde | Jornadas | 07/01/2027 → 28/01/2027 | Dirigido a: Form. profesional y art. plast. y diseño | Estado: Abierto plazo solicitudes</description>
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272116GE110/</link>
@@ -656,6 +649,13 @@
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272116GE112/</link>
       <guid isPermaLink="false">272116GE112</guid>
       <pubDate>Wed, 16 Dec 2026 20:07:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>272116GE117 — HOW TO REACH ALL OUR LEARNERS IN THE PRIMARY ELT CLASS: INCLUSIÓN Y DUA EN EL AULA DE INGLÉS</title>
+      <description>21200025 - CEP Bollullos - Valverde | Curso | 09/02/2027 → 23/02/2027 | Dirigido a: Educación primaria | Estado: Abierto plazo solicitudes</description>
+      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272116GE117/</link>
+      <guid isPermaLink="false">272116GE117</guid>
+      <pubDate>Tue, 22 Dec 2026 20:39:36 +0000</pubDate>
     </item>
     <item>
       <title>272117GE020 — INICIACIÓN AL EQUIPAMIENTO CÓDIGO ESCUELA 4.0 EN EDUCACIÓN PRIMARIA- ARACENA</title>
@@ -859,13 +859,6 @@
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272321GE012/</link>
       <guid isPermaLink="false">272321GE012</guid>
       <pubDate>Thu, 17 Dec 2026 17:02:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>272922GE002 — ITINERARIOS DIDÁCTICOS EN LOS MUSEOS DE MÁLAGA</title>
-      <description>29200014 - CEP Málaga | Curso | 14/01/2027 → 18/02/2027 | Dirigido a: Internivelar | Estado: Abierto plazo solicitudes</description>
-      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272922GE002/</link>
-      <guid isPermaLink="false">272922GE002</guid>
-      <pubDate>Mon, 16 Nov 2026 10:34:36 +0000</pubDate>
     </item>
     <item>
       <title>272922GE008 — RELACIONES SANAS Y PREVENCIÓN DE AUTOLESIONES: GUÍA PRÁCTICA PARA EL BIENESTAR EMOCIONAL EN LA ADOLESCENCIA</title>
@@ -1209,6 +1202,13 @@
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127ALI021/</link>
       <guid isPermaLink="false">274127ALI021</guid>
       <pubDate>Thu, 10 Dec 2026 17:39:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>274127INF004 — PROGRAMA DE IMPLANTACIÓN DE INTELIGENCIA EMOCIONAL</title>
+      <description>41200017 - CEP Sevilla | Curso | 11/01/2027 → 26/04/2027 | Dirigido a: Internivelar | Estado: Abierto plazo solicitudes</description>
+      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127INF004/</link>
+      <guid isPermaLink="false">274127INF004</guid>
+      <pubDate>Tue, 22 Dec 2026 20:39:36 +0000</pubDate>
     </item>
     <item>
       <title>274127INF007 — APRENDIZAJE COOPERATIVO PARA LA MEJORA DE LA CONVIVENCIA</title>
@@ -1729,13 +1729,6 @@
       <pubDate>Thu, 10 Dec 2026 01:15:16 +0000</pubDate>
     </item>
     <item>
-      <title>271408IP003 — ATENCIÓN A LA DIVERSIDAD Y ESTRATEGIAS INCLUSIVAS PARA LA MEJORA DEL APRENDIZAJE MUSICAL</title>
-      <description>14200010 - CEP Córdoba | Curso a Distancia | 12/01/2027 → 28/01/2027 | Dirigido a: Enseñanzas de regimen especial | Estado: Finalizado plazo solicitudes</description>
-      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271408IP003/</link>
-      <guid isPermaLink="false">271408IP003</guid>
-      <pubDate>Tue, 15 Dec 2026 14:32:19 +0000</pubDate>
-    </item>
-    <item>
       <title>271408PR030 — RED DE EQUIPOS DIRECTIVOS DE EEOOII</title>
       <description>14200010 - CEP Córdoba | Curso con Seguimiento | 09/11/2026 → 04/06/2027 | Dirigido a: Educación Permanente | Estado: Finalizado plazo solicitudes</description>
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271408PR030/</link>
@@ -1778,6 +1771,13 @@
       <pubDate>Tue, 24 Nov 2026 13:13:31 +0000</pubDate>
     </item>
     <item>
+      <title>272116GE108 — DISEÑO UNIVERSAL PARA EL APRENDIZAJE (DUA) EN EL AULA Y EN EL CENTRO: COMPETENCIA LECTORA, COMPETENCIA MATEMÁTICA Y CONVIVENCIA EN LOS PATIOS</title>
+      <description>21200025 - CEP Bollullos - Valverde | Curso | 12/01/2027 → 03/03/2027 | Dirigido a: Internivelar | Estado: Finalizado plazo solicitudes</description>
+      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272116GE108/</link>
+      <guid isPermaLink="false">272116GE108</guid>
+      <pubDate>Thu, 17 Dec 2026 17:02:57 +0000</pubDate>
+    </item>
+    <item>
       <title>272318GE015 — RED PROFESIONAL PARA AL</title>
       <description>23200016 - CEP Jaén | Curso | 28/10/2026 → 26/05/2027 | Dirigido a: Internivelar | Estado: Finalizado plazo solicitudes</description>
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272318GE015/</link>
@@ -1804,6 +1804,13 @@
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272318GE050/</link>
       <guid isPermaLink="false">272318GE050</guid>
       <pubDate>Tue, 17 Nov 2026 16:39:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>272922GE002 — ITINERARIOS DIDÁCTICOS EN LOS MUSEOS DE MÁLAGA</title>
+      <description>29200014 - CEP Málaga | Curso | 14/01/2027 → 18/02/2027 | Dirigido a: Internivelar | Estado: Finalizado plazo solicitudes</description>
+      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272922GE002/</link>
+      <guid isPermaLink="false">272922GE002</guid>
+      <pubDate>Mon, 16 Nov 2026 10:34:36 +0000</pubDate>
     </item>
     <item>
       <title>272924KPF429 — COMPETENCIA DIGITAL DOCENTE. NIVEL B2</title>
@@ -1846,13 +1853,6 @@
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271104FEDAP027/</link>
       <guid isPermaLink="false">271104FEDAP027</guid>
       <pubDate>Tue, 23 Jun 2026 12:27:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>271104FP006 — CUADERNO DE SÉNECA PARA FP</title>
-      <description>11200011 - CEP Cádiz | Curso a Distancia | 11/01/2027 → 25/02/2027 | Dirigido a: Form. profesional y art. plast. y diseño | Estado: Publicadas Listas Provisionales</description>
-      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271104FP006/</link>
-      <guid isPermaLink="false">271104FP006</guid>
-      <pubDate>Thu, 26 Nov 2026 11:50:17 +0000</pubDate>
     </item>
     <item>
       <title>271811GE092 — FORMACIÓN PARA COORDINADORES Y COORDINADORAS DEL PLAN DE SALUD LABORAL Y  PRL</title>
@@ -2030,6 +2030,13 @@
       <pubDate>Tue, 10 Nov 2026 23:53:25 +0000</pubDate>
     </item>
     <item>
+      <title>271104FP006 — CUADERNO DE SÉNECA PARA FP</title>
+      <description>11200011 - CEP Cádiz | Curso a Distancia | 11/01/2027 → 25/02/2027 | Dirigido a: Form. profesional y art. plast. y diseño | Estado: Publicadas Listas Definitivas</description>
+      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271104FP006/</link>
+      <guid isPermaLink="false">271104FP006</guid>
+      <pubDate>Thu, 26 Nov 2026 11:50:17 +0000</pubDate>
+    </item>
+    <item>
       <title>271104KRE633 — MOODLE PARA DOCENTES DE ESCUELAS OFICIALES DE IDIOMAS</title>
       <description>11200011 - CEP Cádiz | Curso a Distancia | 18/01/2027 → 18/04/2027 | Dirigido a: Enseñanzas de regimen especial | Estado: Publicadas Listas Definitivas</description>
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271104KRE633/</link>
@@ -2063,6 +2070,13 @@
       <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271408GE031/</link>
       <guid isPermaLink="false">271408GE031</guid>
       <pubDate>Sun, 18 Oct 2026 23:46:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>271408IP003 — ATENCIÓN A LA DIVERSIDAD Y ESTRATEGIAS INCLUSIVAS PARA LA MEJORA DEL APRENDIZAJE MUSICAL</title>
+      <description>14200010 - CEP Córdoba | Curso a Distancia | 12/01/2027 → 28/01/2027 | Dirigido a: Enseñanzas de regimen especial | Estado: Publicadas Listas Definitivas</description>
+      <link>https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271408IP003/</link>
+      <guid isPermaLink="false">271408IP003</guid>
+      <pubDate>Tue, 15 Dec 2026 14:32:19 +0000</pubDate>
     </item>
     <item>
       <title>271408PR008 — RED PROVINCIAL PROFESIONALES COTUTORAS LSE</title>
