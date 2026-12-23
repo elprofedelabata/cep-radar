@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-23T03:02:35.923631+00:00",
-  "total": 426,
+  "generado": "2026-12-23T14:37:36.783246+00:00",
+  "total": 431,
   "actividades": [
     {
       "Código": "271104FEDAP033",
@@ -585,7 +585,7 @@
       "Modalidad": "Curso Semipresencial",
       "Estado": "Abierto plazo solicitudes",
       "Inicio": "02/02/2027",
-      "Fin": "01/03/2027",
+      "Fin": "09/03/2027",
       "Dirigido a": "Internivelar",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271811GE113/"
@@ -1587,18 +1587,6 @@
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272922GE057/"
     },
     {
-      "Código": "272922GE062",
-      "Título": "ATENCIÓN AL ALUMNADO TDAH: ESTRATEGIAS DE INTERVENCIÓN EN PRIMARIA",
-      "CEP": "29200014 - CEP Málaga",
-      "Modalidad": "Curso a Distancia",
-      "Estado": "Abierto plazo solicitudes",
-      "Inicio": "18/01/2027",
-      "Fin": "19/03/2027",
-      "Dirigido a": "Educación primaria",
-      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272922GE062/"
-    },
-    {
       "Código": "272922GE064",
       "Título": "ACCESO A LA LECTO-ESCRITURA AL ALUMNADO USUARIO DE COMUNICACIÓN AUMENTATIVA Y ALTERNATIVA CON APOYO",
       "CEP": "29200014 - CEP Málaga",
@@ -1935,6 +1923,18 @@
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127AAD010/"
     },
     {
+      "Código": "274127AAD018",
+      "Título": "EDUCACIÓN INCLUSIVA EN EL IES POLÍGONO SUR:  CONVIVENCIA E INNOVACIÓN",
+      "CEP": "41200017 - CEP Sevilla",
+      "Modalidad": "Curso",
+      "Estado": "Abierto plazo solicitudes",
+      "Inicio": "26/01/2027",
+      "Fin": "04/05/2027",
+      "Dirigido a": "Internivelar",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127AAD018/"
+    },
+    {
       "Código": "274127ACS011",
       "Título": "EUROPA EN EL AULA DE GEOGRAFÍA E HISTORIA: DE LAS INSTITUCIONES A LA INNOVACIÓN",
       "CEP": "41200017 - CEP Sevilla",
@@ -1945,6 +1945,30 @@
       "Dirigido a": "Internivelar",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127ACS011/"
+    },
+    {
+      "Código": "274127ACS024",
+      "Título": "LA RADIO ESCOLAR: CONTROL TÉCNICO Y GRABACIÓN DE UN PODCAST",
+      "CEP": "41200017 - CEP Sevilla",
+      "Modalidad": "Curso",
+      "Estado": "Abierto plazo solicitudes",
+      "Inicio": "04/02/2027",
+      "Fin": "10/02/2027",
+      "Dirigido a": "Internivelar",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127ACS024/"
+    },
+    {
+      "Código": "274127ACS025",
+      "Título": "LA RADIO ESCOLAR: CONTROL TÉCNICO Y GRABACIÓN DE UN PODCAST",
+      "CEP": "41200017 - CEP Sevilla",
+      "Modalidad": "Curso",
+      "Estado": "Abierto plazo solicitudes",
+      "Inicio": "04/02/2027",
+      "Fin": "10/02/2027",
+      "Dirigido a": "Internivelar",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127ACS025/"
     },
     {
       "Código": "274127ACT007",
@@ -2077,6 +2101,18 @@
       "Dirigido a": "Internivelar",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127INF007/"
+    },
+    {
+      "Código": "274127INF013",
+      "Título": "DIÁLOGOS QUE TRANSFORMAN: EL PODER DE LAS TERTULIAS DIALÓGICAS",
+      "CEP": "41200017 - CEP Sevilla",
+      "Modalidad": "Curso con Seguimiento",
+      "Estado": "Abierto plazo solicitudes",
+      "Inicio": "12/01/2027",
+      "Fin": "06/04/2027",
+      "Dirigido a": "Internivelar",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127INF013/"
     },
     {
       "Código": "274127INF018",
@@ -2271,6 +2307,30 @@
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127PRI032/"
     },
     {
+      "Código": "274127PRI033",
+      "Título": "ATENCIÓN A LA DIVERSIDAD EN EL CEIP LOPE DE RUEDA",
+      "CEP": "41200017 - CEP Sevilla",
+      "Modalidad": "Curso",
+      "Estado": "Abierto plazo solicitudes",
+      "Inicio": "26/01/2027",
+      "Fin": "04/05/2027",
+      "Dirigido a": "Internivelar",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127PRI033/"
+    },
+    {
+      "Código": "274127PRI035",
+      "Título": "METODOLOGÍAS INCLUSIVAS E INNOVADORAS: LABORATORIOS DE LECTURA",
+      "CEP": "41200017 - CEP Sevilla",
+      "Modalidad": "Curso",
+      "Estado": "Abierto plazo solicitudes",
+      "Inicio": "18/01/2027",
+      "Fin": "05/04/2027",
+      "Dirigido a": "Internivelar",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127PRI035/"
+    },
+    {
       "Código": "274127QPF429",
       "Título": "COMPETENCIA DIGITAL DOCENTE NIVEL B2",
       "CEP": "41200017 - CEP Sevilla",
@@ -2449,6 +2509,18 @@
       "Dirigido a": "Internivelar",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274130AD004/"
+    },
+    {
+      "Código": "274130AD005",
+      "Título": "IMPLEMENTACIÓN DE MEDIDAS GENERALES DE ATENCIÓN A LA DIVERSIDAD EN EL AULA ORDINARIA DEL CEIP",
+      "CEP": "41200042 - CEP Mairena del Alcor",
+      "Modalidad": "Curso",
+      "Estado": "Abierto plazo solicitudes",
+      "Inicio": "18/02/2027",
+      "Fin": "04/03/2027",
+      "Dirigido a": "Internivelar",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274130AD005/"
     },
     {
       "Código": "274130ARD003",
@@ -3099,6 +3171,18 @@
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272922GE002/"
     },
     {
+      "Código": "272922GE062",
+      "Título": "ATENCIÓN AL ALUMNADO TDAH: ESTRATEGIAS DE INTERVENCIÓN EN PRIMARIA",
+      "CEP": "29200014 - CEP Málaga",
+      "Modalidad": "Curso a Distancia",
+      "Estado": "Finalizado plazo solicitudes",
+      "Inicio": "18/01/2027",
+      "Fin": "19/03/2027",
+      "Dirigido a": "Educación primaria",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/272922GE062/"
+    },
+    {
       "Código": "272924KPF429",
       "Título": "COMPETENCIA DIGITAL DOCENTE. NIVEL B2",
       "CEP": "29200038 - CEP Ronda",
@@ -3279,18 +3363,6 @@
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127AAD008/"
     },
     {
-      "Código": "274127ARE002",
-      "Título": "PEDAGOGÍA DEL INSTRUMENTO. ATENCIÓN PLENA, REGULACIÓN EMOCIONAL Y CONCIENCIA CORPORAL.",
-      "CEP": "41200017 - CEP Sevilla",
-      "Modalidad": "Curso con Seguimiento",
-      "Estado": "Publicadas Listas Provisionales",
-      "Inicio": "14/01/2027",
-      "Fin": "30/03/2027",
-      "Dirigido a": "Enseñanzas de regimen especial",
-      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127ARE002/"
-    },
-    {
       "Código": "274127ARE008",
       "Título": "MÁS ALLÁ DE LA TÉCNICA: SALUD Y PROTECCIÓN EN LA FORMACIÓN DE LA DANZA",
       "CEP": "41200017 - CEP Sevilla",
@@ -3337,18 +3409,6 @@
       "Dirigido a": "Internivelar",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274131GE011/"
-    },
-    {
-      "Código": "279923KPF429",
-      "Título": "COMPETENCIA DIGITAL DOCENTE NIVEL B2",
-      "CEP": "29200026 - CEP Marbella - Coín",
-      "Modalidad": "Curso a Distancia",
-      "Estado": "Publicadas Listas Provisionales",
-      "Inicio": "18/01/2027",
-      "Fin": "18/03/2027",
-      "Dirigido a": "Internivelar",
-      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279923KPF429/"
     },
     {
       "Código": "279923KPF432",
@@ -4203,16 +4263,16 @@
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127ALI006/"
     },
     {
-      "Código": "274127ARE003",
-      "Título": "DRAMATURGIA APLICADA A LA CREACIÓN COREOGRÁFICA",
+      "Código": "274127ARE002",
+      "Título": "PEDAGOGÍA DEL INSTRUMENTO. ATENCIÓN PLENA, REGULACIÓN EMOCIONAL Y CONCIENCIA CORPORAL.",
       "CEP": "41200017 - CEP Sevilla",
-      "Modalidad": "Curso",
+      "Modalidad": "Curso con Seguimiento",
       "Estado": "Publicadas Listas Definitivas",
-      "Inicio": "14/12/2026",
-      "Fin": "17/12/2026",
+      "Inicio": "14/01/2027",
+      "Fin": "30/03/2027",
       "Dirigido a": "Enseñanzas de regimen especial",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127ARE003/"
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127ARE002/"
     },
     {
       "Código": "274127ARE012",
@@ -4947,6 +5007,18 @@
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279921KPI441/"
     },
     {
+      "Código": "279923KPF429",
+      "Título": "COMPETENCIA DIGITAL DOCENTE NIVEL B2",
+      "CEP": "29200026 - CEP Marbella - Coín",
+      "Modalidad": "Curso a Distancia",
+      "Estado": "Publicadas Listas Definitivas",
+      "Inicio": "18/01/2027",
+      "Fin": "18/03/2027",
+      "Dirigido a": "Internivelar",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279923KPF429/"
+    },
+    {
       "Código": "279923KPI441",
       "Título": "JORNADA DE FORMACIÓN CAMBRIDGE: CLIL METHODOLOGY AND PRACTICE",
       "CEP": "29200026 - CEP Marbella - Coín",
@@ -4993,18 +5065,6 @@
       "Dirigido a": "Internivelar",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279929KPF617/"
-    },
-    {
-      "Código": "279930CI257",
-      "Título": "PROGRAMA DE PREVENCIÓN DEL ACOSO ESCOLAR Y CIBERACOSO (CONRED) EN CENTROS EDUCATIVOS",
-      "CEP": "41200042 - CEP Mairena del Alcor",
-      "Modalidad": "Curso a Distancia",
-      "Estado": "Publicadas Listas Definitivas",
-      "Inicio": "10/12/2026",
-      "Fin": "10/02/2027",
-      "Dirigido a": "Internivelar",
-      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279930CI257/"
     },
     {
       "Código": "279930KPF248",
