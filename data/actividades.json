@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-23T14:37:36.783246+00:00",
+  "generado": "2026-12-23T20:25:47.876813+00:00",
   "total": 431,
   "actividades": [
     {
@@ -3411,18 +3411,6 @@
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274131GE011/"
     },
     {
-      "Código": "279923KPF432",
-      "Título": "COMPETENCIA DIGITAL DOCENTE NIVEL B1",
-      "CEP": "29200026 - CEP Marbella - Coín",
-      "Modalidad": "Curso a Distancia",
-      "Estado": "Publicadas Listas Provisionales",
-      "Inicio": "18/01/2027",
-      "Fin": "18/03/2027",
-      "Dirigido a": "Internivelar",
-      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279923KPF432/"
-    },
-    {
       "Código": "279927KPF543",
       "Título": "JEFATURA DE ESTUDIOS: ORGANIZACIÓN Y FUNCIONAMIENTO (CONSERVATORIOS)",
       "CEP": "41200017 - CEP Sevilla",
@@ -5017,6 +5005,18 @@
       "Dirigido a": "Internivelar",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279923KPF429/"
+    },
+    {
+      "Código": "279923KPF432",
+      "Título": "COMPETENCIA DIGITAL DOCENTE NIVEL B1",
+      "CEP": "29200026 - CEP Marbella - Coín",
+      "Modalidad": "Curso a Distancia",
+      "Estado": "Publicadas Listas Definitivas",
+      "Inicio": "18/01/2027",
+      "Fin": "18/03/2027",
+      "Dirigido a": "Internivelar",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279923KPF432/"
     },
     {
       "Código": "279923KPI441",
