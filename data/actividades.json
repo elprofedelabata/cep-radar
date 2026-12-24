@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-24T10:02:39.777300+00:00",
+  "generado": "2026-12-24T17:31:02.219012+00:00",
   "total": 431,
   "actividades": [
     {
@@ -3375,18 +3375,6 @@
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127ARE008/"
     },
     {
-      "Código": "274127PRI012",
-      "Título": "PENTAMANÍA, DEL GR. ¿¿¿¿¿ /PÉNTE/ 'CINCO' Y -MANÍA",
-      "CEP": "41200017 - CEP Sevilla",
-      "Modalidad": "Curso",
-      "Estado": "Publicadas Listas Provisionales",
-      "Inicio": "18/01/2027",
-      "Fin": "05/04/2027",
-      "Dirigido a": "Internivelar",
-      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127PRI012/"
-    },
-    {
       "Código": "274128ACT004",
       "Título": "DESARROLLO DE LA COMPETENCIA MATEMÁTICA · INFANTIL Y PRIMARIA",
       "CEP": "41200029 - CEP Castilleja de la Cuesta",
@@ -4381,6 +4369,18 @@
       "Dirigido a": "Educación secundaria obligatoria",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127PCT037/"
+    },
+    {
+      "Código": "274127PRI012",
+      "Título": "PENTAMANÍA, DEL GR. ¿¿¿¿¿ /PÉNTE/ 'CINCO' Y -MANÍA",
+      "CEP": "41200017 - CEP Sevilla",
+      "Modalidad": "Curso",
+      "Estado": "Publicadas Listas Definitivas",
+      "Inicio": "18/01/2027",
+      "Fin": "05/04/2027",
+      "Dirigido a": "Internivelar",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127PRI012/"
     },
     {
       "Código": "274127REL001",
