@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-29T04:32:01.897664+00:00",
+  "generado": "2026-12-29T15:35:19.530451+00:00",
   "total": 429,
   "actividades": [
     {
@@ -2259,18 +2259,6 @@
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127PRI007/"
     },
     {
-      "Código": "274127PRI010",
-      "Título": "GESTIÓN EMOCIONAL Y CONTROL DE LA CONVIVENCIA EN EL AULA",
-      "CEP": "41200017 - CEP Sevilla",
-      "Modalidad": "Curso",
-      "Estado": "Abierto plazo solicitudes",
-      "Inicio": "11/01/2027",
-      "Fin": "30/03/2027",
-      "Dirigido a": "Internivelar",
-      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127PRI010/"
-    },
-    {
       "Código": "274127PRI024",
       "Título": "DRAMA FOR SCIENCE TEACHERS IN BILINGUAL CONTEXTS",
       "CEP": "41200017 - CEP Sevilla",
@@ -3361,6 +3349,18 @@
       "Dirigido a": "Enseñanzas de regimen especial",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127ARE008/"
+    },
+    {
+      "Código": "274127PRI010",
+      "Título": "GESTIÓN EMOCIONAL Y CONTROL DE LA CONVIVENCIA EN EL AULA",
+      "CEP": "41200017 - CEP Sevilla",
+      "Modalidad": "Curso",
+      "Estado": "Publicadas Listas Provisionales",
+      "Inicio": "11/01/2027",
+      "Fin": "30/03/2027",
+      "Dirigido a": "Internivelar",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127PRI010/"
     },
     {
       "Código": "274128ACT004",
