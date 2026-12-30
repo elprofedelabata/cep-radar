@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-30T00:03:50.841132+00:00",
-  "total": 429,
+  "generado": "2026-12-30T10:14:33.272318+00:00",
+  "total": 431,
   "actividades": [
     {
       "Código": "271104FEDAP033",
@@ -577,6 +577,18 @@
       "Dirigido a": "Equipos directivos",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271811GE104/"
+    },
+    {
+      "Código": "271811GE108",
+      "Título": "ACTIVA A TU ALUMNADO A TRAVÉS DEL JUEGO Y LA GAMIFICACIÓN",
+      "CEP": "18200016 - CEP Granada",
+      "Modalidad": "Curso Semipresencial",
+      "Estado": "Abierto plazo solicitudes",
+      "Inicio": "27/01/2027",
+      "Fin": "05/03/2027",
+      "Dirigido a": "Internivelar",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/271811GE108/"
     },
     {
       "Código": "271811GE113",
@@ -3385,6 +3397,18 @@
       "Dirigido a": "Internivelar",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274131GE011/"
+    },
+    {
+      "Código": "279916KRH013",
+      "Título": "INICIACIÓN A LA PREVENCIÓN DE RIESGOS LABORALES EN LA DOCENCIA (TODAS LAS RESOLUCIONES)",
+      "CEP": "21200025 - CEP Bollullos - Valverde",
+      "Modalidad": "Curso a Distancia",
+      "Estado": "Publicadas Listas Provisionales",
+      "Inicio": "29/01/2027",
+      "Fin": "03/03/2027",
+      "Dirigido a": "Internivelar",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279916KRH013/"
     },
     {
       "Código": "279927KPF543",
