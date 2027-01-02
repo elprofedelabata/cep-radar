@@ -1,6 +1,6 @@
 {
-  "generado": "2027-01-01T18:41:46.533101+00:00",
-  "total": 431,
+  "generado": "2027-01-02T00:25:57.309532+00:00",
+  "total": 432,
   "actividades": [
     {
       "Código": "271104FEDAP033",
@@ -2833,6 +2833,18 @@
       "Dirigido a": "Internivelar",
       "Opciones": "DetalleInscripciónAdmitidosEncuesta",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279915KPI593/"
+    },
+    {
+      "Código": "279916QPF429",
+      "Título": "COMPETENCIA DIGITAL DOCENTE NIVEL B2",
+      "CEP": "21200025 - CEP Bollullos - Valverde",
+      "Modalidad": "Curso a Distancia",
+      "Estado": "Abierto plazo solicitudes",
+      "Inicio": "01/02/2027",
+      "Fin": "29/03/2027",
+      "Dirigido a": "Internivelar",
+      "Opciones": "DetalleInscripciónAdmitidosEncuesta",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279916QPF429/"
     },
     {
       "Código": "279917KPI594",
